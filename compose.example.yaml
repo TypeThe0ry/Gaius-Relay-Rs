@@ -1,0 +1,26 @@
+# One service: the Rust relay. No registry.
+# Publish behind a TLS reverse proxy that forwards to 127.0.0.1:8080.
+services:
+  relay:
+    image: gaius-relay-node-rs
+    build:
+      context: .
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp:uid=65532,gid=65532,mode=0700
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    ports:
+      - "127.0.0.1:8080:8080"
+    environment:
+      GAIUS_ALLOWED_ORIGINS: "https://play.example.com"
+      GAIUS_ALLOWED_HOSTS: "mc.example.com"
+      GAIUS_ALLOWED_PORTS: "25565"
+      # GAIUS_BRIDGE_TOKEN: "change-me"
+      # The image listens on 0.0.0.0, so private targets are off by default.
+      # For a Minecraft server on a private address, allow exactly that target:
+      # GAIUS_ALLOW_PRIVATE_TARGETS: "1"
+      # GAIUS_ALLOWED_HOSTS: "10.0.0.5"
+      # GAIUS_ALLOWED_PORTS: "25565"

@@ -1,0 +1,18 @@
+{
+ "offlinePlayerUuid": [
+  "Steve",
+  "Alex",
+  "GaiusOnline",
+  "a",
+  "_",
+  "xxxxxxxxxxxxxxxx",
+  "Ünïcode",
+  ""
+ ],
+ "validateRelaySkinDescriptor": {
+  "generated": {
+   "seed": 7,
+   "count": 200
+  }
+ }
+}
