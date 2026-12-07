@@ -1,0 +1,979 @@
+{
+ "cases": [
+  {
+   "name": "defaults",
+   "env": {}
+  },
+  {
+   "name": "GAIUS_BRIDGE_PORT=1",
+   "env": {
+    "GAIUS_BRIDGE_PORT": "1"
+   }
+  },
+  {
+   "name": "GAIUS_BRIDGE_PORT=65535",
+   "env": {
+    "GAIUS_BRIDGE_PORT": "65535"
+   }
+  },
+  {
+   "name": "GAIUS_BRIDGE_PORT=0",
+   "env": {
+    "GAIUS_BRIDGE_PORT": "0"
+   }
+  },
+  {
+   "name": "GAIUS_BRIDGE_PORT=65536",
+   "env": {
+    "GAIUS_BRIDGE_PORT": "65536"
+   }
+  },
+  {
+   "name": "GAIUS_CONNECT_TIMEOUT_MS=100",
+   "env": {
+    "GAIUS_CONNECT_TIMEOUT_MS": "100"
+   }
+  },
+  {
+   "name": "GAIUS_CONNECT_TIMEOUT_MS=60000",
+   "env": {
+    "GAIUS_CONNECT_TIMEOUT_MS": "60000"
+   }
+  },
+  {
+   "name": "GAIUS_CONNECT_TIMEOUT_MS=99",
+   "env": {
+    "GAIUS_CONNECT_TIMEOUT_MS": "99"
+   }
+  },
+  {
+   "name": "GAIUS_CONNECT_TIMEOUT_MS=60001",
+   "env": {
+    "GAIUS_CONNECT_TIMEOUT_MS": "60001"
+   }
+  },
+  {
+   "name": "GAIUS_DNS_RETRY_ATTEMPTS=0",
+   "env": {
+    "GAIUS_DNS_RETRY_ATTEMPTS": "0"
+   }
+  },
+  {
+   "name": "GAIUS_DNS_RETRY_ATTEMPTS=3",
+   "env": {
+    "GAIUS_DNS_RETRY_ATTEMPTS": "3"
+   }
+  },
+  {
+   "name": "GAIUS_DNS_RETRY_ATTEMPTS=-1",
+   "env": {
+    "GAIUS_DNS_RETRY_ATTEMPTS": "-1"
+   }
+  },
+  {
+   "name": "GAIUS_DNS_RETRY_ATTEMPTS=4",
+   "env": {
+    "GAIUS_DNS_RETRY_ATTEMPTS": "4"
+   }
+  },
+  {
+   "name": "GAIUS_DNS_RETRY_DELAY_MS=0",
+   "env": {
+    "GAIUS_DNS_RETRY_DELAY_MS": "0"
+   }
+  },
+  {
+   "name": "GAIUS_DNS_RETRY_DELAY_MS=500",
+   "env": {
+    "GAIUS_DNS_RETRY_DELAY_MS": "500"
+   }
+  },
+  {
+   "name": "GAIUS_DNS_RETRY_DELAY_MS=-1",
+   "env": {
+    "GAIUS_DNS_RETRY_DELAY_MS": "-1"
+   }
+  },
+  {
+   "name": "GAIUS_DNS_RETRY_DELAY_MS=501",
+   "env": {
+    "GAIUS_DNS_RETRY_DELAY_MS": "501"
+   }
+  },
+  {
+   "name": "GAIUS_IDLE_TIMEOUT_MS=1000",
+   "env": {
+    "GAIUS_IDLE_TIMEOUT_MS": "1000"
+   }
+  },
+  {
+   "name": "GAIUS_IDLE_TIMEOUT_MS=3600000",
+   "env": {
+    "GAIUS_IDLE_TIMEOUT_MS": "3600000"
+   }
+  },
+  {
+   "name": "GAIUS_IDLE_TIMEOUT_MS=999",
+   "env": {
+    "GAIUS_IDLE_TIMEOUT_MS": "999"
+   }
+  },
+  {
+   "name": "GAIUS_IDLE_TIMEOUT_MS=3600001",
+   "env": {
+    "GAIUS_IDLE_TIMEOUT_MS": "3600001"
+   }
+  },
+  {
+   "name": "GAIUS_MAXIMUM_CONNECTIONS=1",
+   "env": {
+    "GAIUS_MAXIMUM_CONNECTIONS": "1"
+   }
+  },
+  {
+   "name": "GAIUS_MAXIMUM_CONNECTIONS=100000",
+   "env": {
+    "GAIUS_MAXIMUM_CONNECTIONS": "100000"
+   }
+  },
+  {
+   "name": "GAIUS_MAXIMUM_CONNECTIONS=0",
+   "env": {
+    "GAIUS_MAXIMUM_CONNECTIONS": "0"
+   }
+  },
+  {
+   "name": "GAIUS_MAXIMUM_CONNECTIONS=100001",
+   "env": {
+    "GAIUS_MAXIMUM_CONNECTIONS": "100001"
+   }
+  },
+  {
+   "name": "GAIUS_MAXIMUM_FRAME_BYTES=1024",
+   "env": {
+    "GAIUS_MAXIMUM_FRAME_BYTES": "1024"
+   }
+  },
+  {
+   "name": "GAIUS_MAXIMUM_FRAME_BYTES=16777216",
+   "env": {
+    "GAIUS_MAXIMUM_FRAME_BYTES": "16777216"
+   }
+  },
+  {
+   "name": "GAIUS_MAXIMUM_FRAME_BYTES=1023",
+   "env": {
+    "GAIUS_MAXIMUM_FRAME_BYTES": "1023"
+   }
+  },
+  {
+   "name": "GAIUS_MAXIMUM_FRAME_BYTES=16777217",
+   "env": {
+    "GAIUS_MAXIMUM_FRAME_BYTES": "16777217"
+   }
+  },
+  {
+   "name": "GAIUS_TARGET_AFFINITY_MS=1000",
+   "env": {
+    "GAIUS_TARGET_AFFINITY_MS": "1000"
+   }
+  },
+  {
+   "name": "GAIUS_TARGET_AFFINITY_MS=3600000",
+   "env": {
+    "GAIUS_TARGET_AFFINITY_MS": "3600000"
+   }
+  },
+  {
+   "name": "GAIUS_TARGET_AFFINITY_MS=999",
+   "env": {
+    "GAIUS_TARGET_AFFINITY_MS": "999"
+   }
+  },
+  {
+   "name": "GAIUS_TARGET_AFFINITY_MS=3600001",
+   "env": {
+    "GAIUS_TARGET_AFFINITY_MS": "3600001"
+   }
+  },
+  {
+   "name": "GAIUS_MAXIMUM_TARGET_ROUTES=16",
+   "env": {
+    "GAIUS_MAXIMUM_TARGET_ROUTES": "16"
+   }
+  },
+  {
+   "name": "GAIUS_MAXIMUM_TARGET_ROUTES=100000",
+   "env": {
+    "GAIUS_MAXIMUM_TARGET_ROUTES": "100000"
+   }
+  },
+  {
+   "name": "GAIUS_MAXIMUM_TARGET_ROUTES=15",
+   "env": {
+    "GAIUS_MAXIMUM_TARGET_ROUTES": "15"
+   }
+  },
+  {
+   "name": "GAIUS_MAXIMUM_TARGET_ROUTES=100001",
+   "env": {
+    "GAIUS_MAXIMUM_TARGET_ROUTES": "100001"
+   }
+  },
+  {
+   "name": "GAIUS_RESOURCE_PACK_CACHE_MS=0",
+   "env": {
+    "GAIUS_RESOURCE_PACK_CACHE_MS": "0"
+   }
+  },
+  {
+   "name": "GAIUS_RESOURCE_PACK_CACHE_MS=86400000",
+   "env": {
+    "GAIUS_RESOURCE_PACK_CACHE_MS": "86400000"
+   }
+  },
+  {
+   "name": "GAIUS_RESOURCE_PACK_CACHE_MS=-1",
+   "env": {
+    "GAIUS_RESOURCE_PACK_CACHE_MS": "-1"
+   }
+  },
+  {
+   "name": "GAIUS_RESOURCE_PACK_CACHE_MS=86400001",
+   "env": {
+    "GAIUS_RESOURCE_PACK_CACHE_MS": "86400001"
+   }
+  },
+  {
+   "name": "GAIUS_RESOURCE_PACK_HEADERS_TIMEOUT_MS=1000",
+   "env": {
+    "GAIUS_RESOURCE_PACK_HEADERS_TIMEOUT_MS": "1000"
+   }
+  },
+  {
+   "name": "GAIUS_RESOURCE_PACK_HEADERS_TIMEOUT_MS=120000",
+   "env": {
+    "GAIUS_RESOURCE_PACK_HEADERS_TIMEOUT_MS": "120000"
+   }
+  },
+  {
+   "name": "GAIUS_RESOURCE_PACK_HEADERS_TIMEOUT_MS=999",
+   "env": {
+    "GAIUS_RESOURCE_PACK_HEADERS_TIMEOUT_MS": "999"
+   }
+  },
+  {
+   "name": "GAIUS_RESOURCE_PACK_HEADERS_TIMEOUT_MS=120001",
+   "env": {
+    "GAIUS_RESOURCE_PACK_HEADERS_TIMEOUT_MS": "120001"
+   }
+  },
+  {
+   "name": "GAIUS_RESOURCE_PACK_BODY_IDLE_TIMEOUT_MS=1000",
+   "env": {
+    "GAIUS_RESOURCE_PACK_BODY_IDLE_TIMEOUT_MS": "1000"
+   }
+  },
+  {
+   "name": "GAIUS_RESOURCE_PACK_BODY_IDLE_TIMEOUT_MS=120000",
+   "env": {
+    "GAIUS_RESOURCE_PACK_BODY_IDLE_TIMEOUT_MS": "120000"
+   }
+  },
+  {
+   "name": "GAIUS_RESOURCE_PACK_BODY_IDLE_TIMEOUT_MS=999",
+   "env": {
+    "GAIUS_RESOURCE_PACK_BODY_IDLE_TIMEOUT_MS": "999"
+   }
+  },
+  {
+   "name": "GAIUS_RESOURCE_PACK_BODY_IDLE_TIMEOUT_MS=120001",
+   "env": {
+    "GAIUS_RESOURCE_PACK_BODY_IDLE_TIMEOUT_MS": "120001"
+   }
+  },
+  {
+   "name": "GAIUS_RESOURCE_PACK_OVERALL_TIMEOUT_MS=5000",
+   "env": {
+    "GAIUS_RESOURCE_PACK_OVERALL_TIMEOUT_MS": "5000"
+   }
+  },
+  {
+   "name": "GAIUS_RESOURCE_PACK_OVERALL_TIMEOUT_MS=120000",
+   "env": {
+    "GAIUS_RESOURCE_PACK_OVERALL_TIMEOUT_MS": "120000"
+   }
+  },
+  {
+   "name": "GAIUS_RESOURCE_PACK_OVERALL_TIMEOUT_MS=4999",
+   "env": {
+    "GAIUS_RESOURCE_PACK_OVERALL_TIMEOUT_MS": "4999"
+   }
+  },
+  {
+   "name": "GAIUS_RESOURCE_PACK_OVERALL_TIMEOUT_MS=120001",
+   "env": {
+    "GAIUS_RESOURCE_PACK_OVERALL_TIMEOUT_MS": "120001"
+   }
+  },
+  {
+   "name": "GAIUS_RESOURCE_PACK_STREAM_OVERALL_TIMEOUT_MS=5000",
+   "env": {
+    "GAIUS_RESOURCE_PACK_STREAM_OVERALL_TIMEOUT_MS": "5000"
+   }
+  },
+  {
+   "name": "GAIUS_RESOURCE_PACK_STREAM_OVERALL_TIMEOUT_MS=600000",
+   "env": {
+    "GAIUS_RESOURCE_PACK_STREAM_OVERALL_TIMEOUT_MS": "600000"
+   }
+  },
+  {
+   "name": "GAIUS_RESOURCE_PACK_STREAM_OVERALL_TIMEOUT_MS=4999",
+   "env": {
+    "GAIUS_RESOURCE_PACK_STREAM_OVERALL_TIMEOUT_MS": "4999"
+   }
+  },
+  {
+   "name": "GAIUS_RESOURCE_PACK_STREAM_OVERALL_TIMEOUT_MS=600001",
+   "env": {
+    "GAIUS_RESOURCE_PACK_STREAM_OVERALL_TIMEOUT_MS": "600001"
+   }
+  },
+  {
+   "name": "GAIUS_RESOURCE_PACK_CACHE_BYTES=0",
+   "env": {
+    "GAIUS_RESOURCE_PACK_CACHE_BYTES": "0"
+   }
+  },
+  {
+   "name": "GAIUS_RESOURCE_PACK_CACHE_BYTES=4294967296",
+   "env": {
+    "GAIUS_RESOURCE_PACK_CACHE_BYTES": "4294967296"
+   }
+  },
+  {
+   "name": "GAIUS_RESOURCE_PACK_CACHE_BYTES=-1",
+   "env": {
+    "GAIUS_RESOURCE_PACK_CACHE_BYTES": "-1"
+   }
+  },
+  {
+   "name": "GAIUS_RESOURCE_PACK_CACHE_BYTES=4294967297",
+   "env": {
+    "GAIUS_RESOURCE_PACK_CACHE_BYTES": "4294967297"
+   }
+  },
+  {
+   "name": "GAIUS_RESOURCE_PACK_CACHE_ENTRIES=0",
+   "env": {
+    "GAIUS_RESOURCE_PACK_CACHE_ENTRIES": "0"
+   }
+  },
+  {
+   "name": "GAIUS_RESOURCE_PACK_CACHE_ENTRIES=4096",
+   "env": {
+    "GAIUS_RESOURCE_PACK_CACHE_ENTRIES": "4096"
+   }
+  },
+  {
+   "name": "GAIUS_RESOURCE_PACK_CACHE_ENTRIES=-1",
+   "env": {
+    "GAIUS_RESOURCE_PACK_CACHE_ENTRIES": "-1"
+   }
+  },
+  {
+   "name": "GAIUS_RESOURCE_PACK_CACHE_ENTRIES=4097",
+   "env": {
+    "GAIUS_RESOURCE_PACK_CACHE_ENTRIES": "4097"
+   }
+  },
+  {
+   "name": "coerce ''",
+   "env": {
+    "GAIUS_DNS_RETRY_DELAY_MS": ""
+   }
+  },
+  {
+   "name": "coerce ' 42 '",
+   "env": {
+    "GAIUS_DNS_RETRY_DELAY_MS": " 42 "
+   }
+  },
+  {
+   "name": "coerce '\\ufeff42'",
+   "env": {
+    "GAIUS_DNS_RETRY_DELAY_MS": "﻿42"
+   }
+  },
+  {
+   "name": "coerce '0x10'",
+   "env": {
+    "GAIUS_DNS_RETRY_DELAY_MS": "0x10"
+   }
+  },
+  {
+   "name": "coerce '0o7'",
+   "env": {
+    "GAIUS_DNS_RETRY_DELAY_MS": "0o7"
+   }
+  },
+  {
+   "name": "coerce '0b1'",
+   "env": {
+    "GAIUS_DNS_RETRY_DELAY_MS": "0b1"
+   }
+  },
+  {
+   "name": "coerce '1e3'",
+   "env": {
+    "GAIUS_IDLE_TIMEOUT_MS": "1e3"
+   }
+  },
+  {
+   "name": "coerce '4.5'",
+   "env": {
+    "GAIUS_IDLE_TIMEOUT_MS": "4.5"
+   }
+  },
+  {
+   "name": "coerce 'abc'",
+   "env": {
+    "GAIUS_IDLE_TIMEOUT_MS": "abc"
+   }
+  },
+  {
+   "name": "coerce '-0'",
+   "env": {
+    "GAIUS_DNS_RETRY_DELAY_MS": "-0"
+   }
+  },
+  {
+   "name": "coerce '+5'",
+   "env": {
+    "GAIUS_DNS_RETRY_DELAY_MS": "+5"
+   }
+  },
+  {
+   "name": "coerce 'Infinity'",
+   "env": {
+    "GAIUS_IDLE_TIMEOUT_MS": "Infinity"
+   }
+  },
+  {
+   "name": "coerce '1_0'",
+   "env": {
+    "GAIUS_IDLE_TIMEOUT_MS": "1_0"
+   }
+  },
+  {
+   "name": "coerce '\\xa07'",
+   "env": {
+    "GAIUS_IDLE_TIMEOUT_MS": " 7"
+   }
+  },
+  {
+   "name": "coerce '\\x8512'",
+   "env": {
+    "GAIUS_IDLE_TIMEOUT_MS": "12"
+   }
+  },
+  {
+   "name": "ports '*'",
+   "env": {
+    "GAIUS_ALLOWED_PORTS": "*"
+   }
+  },
+  {
+   "name": "rp ports '*'",
+   "env": {
+    "GAIUS_ALLOWED_RESOURCE_PACK_PORTS": "*",
+    "GAIUS_ALLOWED_PORTS": "25565"
+   }
+  },
+  {
+   "name": "ports '25565'",
+   "env": {
+    "GAIUS_ALLOWED_PORTS": "25565"
+   }
+  },
+  {
+   "name": "rp ports '25565'",
+   "env": {
+    "GAIUS_ALLOWED_RESOURCE_PACK_PORTS": "25565",
+    "GAIUS_ALLOWED_PORTS": "25565"
+   }
+  },
+  {
+   "name": "ports '1-1024, 25565 ,*'",
+   "env": {
+    "GAIUS_ALLOWED_PORTS": "1-1024, 25565 ,*"
+   }
+  },
+  {
+   "name": "rp ports '1-1024, 25565 ,*'",
+   "env": {
+    "GAIUS_ALLOWED_RESOURCE_PACK_PORTS": "1-1024, 25565 ,*",
+    "GAIUS_ALLOWED_PORTS": "25565"
+   }
+  },
+  {
+   "name": "ports ''",
+   "env": {
+    "GAIUS_ALLOWED_PORTS": ""
+   }
+  },
+  {
+   "name": "rp ports ''",
+   "env": {
+    "GAIUS_ALLOWED_RESOURCE_PACK_PORTS": "",
+    "GAIUS_ALLOWED_PORTS": "25565"
+   }
+  },
+  {
+   "name": "ports ',, ,'",
+   "env": {
+    "GAIUS_ALLOWED_PORTS": ",, ,"
+   }
+  },
+  {
+   "name": "rp ports ',, ,'",
+   "env": {
+    "GAIUS_ALLOWED_RESOURCE_PACK_PORTS": ",, ,",
+    "GAIUS_ALLOWED_PORTS": "25565"
+   }
+  },
+  {
+   "name": "ports '0'",
+   "env": {
+    "GAIUS_ALLOWED_PORTS": "0"
+   }
+  },
+  {
+   "name": "rp ports '0'",
+   "env": {
+    "GAIUS_ALLOWED_RESOURCE_PACK_PORTS": "0",
+    "GAIUS_ALLOWED_PORTS": "25565"
+   }
+  },
+  {
+   "name": "ports '65536'",
+   "env": {
+    "GAIUS_ALLOWED_PORTS": "65536"
+   }
+  },
+  {
+   "name": "rp ports '65536'",
+   "env": {
+    "GAIUS_ALLOWED_RESOURCE_PACK_PORTS": "65536",
+    "GAIUS_ALLOWED_PORTS": "25565"
+   }
+  },
+  {
+   "name": "ports '10-5'",
+   "env": {
+    "GAIUS_ALLOWED_PORTS": "10-5"
+   }
+  },
+  {
+   "name": "rp ports '10-5'",
+   "env": {
+    "GAIUS_ALLOWED_RESOURCE_PACK_PORTS": "10-5",
+    "GAIUS_ALLOWED_PORTS": "25565"
+   }
+  },
+  {
+   "name": "ports 'a'",
+   "env": {
+    "GAIUS_ALLOWED_PORTS": "a"
+   }
+  },
+  {
+   "name": "rp ports 'a'",
+   "env": {
+    "GAIUS_ALLOWED_RESOURCE_PACK_PORTS": "a",
+    "GAIUS_ALLOWED_PORTS": "25565"
+   }
+  },
+  {
+   "name": "ports '123456'",
+   "env": {
+    "GAIUS_ALLOWED_PORTS": "123456"
+   }
+  },
+  {
+   "name": "rp ports '123456'",
+   "env": {
+    "GAIUS_ALLOWED_RESOURCE_PACK_PORTS": "123456",
+    "GAIUS_ALLOWED_PORTS": "25565"
+   }
+  },
+  {
+   "name": "ports '1-2-3'",
+   "env": {
+    "GAIUS_ALLOWED_PORTS": "1-2-3"
+   }
+  },
+  {
+   "name": "rp ports '1-2-3'",
+   "env": {
+    "GAIUS_ALLOWED_RESOURCE_PACK_PORTS": "1-2-3",
+    "GAIUS_ALLOWED_PORTS": "25565"
+   }
+  },
+  {
+   "name": "ports ' 80 '",
+   "env": {
+    "GAIUS_ALLOWED_PORTS": " 80 "
+   }
+  },
+  {
+   "name": "rp ports ' 80 '",
+   "env": {
+    "GAIUS_ALLOWED_RESOURCE_PACK_PORTS": " 80 ",
+    "GAIUS_ALLOWED_PORTS": "25565"
+   }
+  },
+  {
+   "name": "hosts 'a.example, ,b.example'",
+   "env": {
+    "GAIUS_ALLOWED_HOSTS": "a.example, ,b.example"
+   }
+  },
+  {
+   "name": "origins 'a.example, ,b.example'",
+   "env": {
+    "GAIUS_ALLOWED_ORIGINS": "a.example, ,b.example"
+   }
+  },
+  {
+   "name": "rp hosts 'a.example, ,b.example'",
+   "env": {
+    "GAIUS_ALLOWED_RESOURCE_PACK_HOSTS": "a.example, ,b.example"
+   }
+  },
+  {
+   "name": "hosts ''",
+   "env": {
+    "GAIUS_ALLOWED_HOSTS": ""
+   }
+  },
+  {
+   "name": "origins ''",
+   "env": {
+    "GAIUS_ALLOWED_ORIGINS": ""
+   }
+  },
+  {
+   "name": "rp hosts ''",
+   "env": {
+    "GAIUS_ALLOWED_RESOURCE_PACK_HOSTS": ""
+   }
+  },
+  {
+   "name": "hosts '*'",
+   "env": {
+    "GAIUS_ALLOWED_HOSTS": "*"
+   }
+  },
+  {
+   "name": "origins '*'",
+   "env": {
+    "GAIUS_ALLOWED_ORIGINS": "*"
+   }
+  },
+  {
+   "name": "rp hosts '*'",
+   "env": {
+    "GAIUS_ALLOWED_RESOURCE_PACK_HOSTS": "*"
+   }
+  },
+  {
+   "name": "hosts ', '",
+   "env": {
+    "GAIUS_ALLOWED_HOSTS": ", "
+   }
+  },
+  {
+   "name": "origins ', '",
+   "env": {
+    "GAIUS_ALLOWED_ORIGINS": ", "
+   }
+  },
+  {
+   "name": "rp hosts ', '",
+   "env": {
+    "GAIUS_ALLOWED_RESOURCE_PACK_HOSTS": ", "
+   }
+  },
+  {
+   "name": "private 127.0.0.1 None",
+   "env": {
+    "GAIUS_BRIDGE_HOST": "127.0.0.1"
+   }
+  },
+  {
+   "name": "private 127.0.0.1 1",
+   "env": {
+    "GAIUS_BRIDGE_HOST": "127.0.0.1",
+    "GAIUS_ALLOW_PRIVATE_TARGETS": "1"
+   }
+  },
+  {
+   "name": "private 127.0.0.1 0",
+   "env": {
+    "GAIUS_BRIDGE_HOST": "127.0.0.1",
+    "GAIUS_ALLOW_PRIVATE_TARGETS": "0"
+   }
+  },
+  {
+   "name": "private 127.0.0.1 ",
+   "env": {
+    "GAIUS_BRIDGE_HOST": "127.0.0.1",
+    "GAIUS_ALLOW_PRIVATE_TARGETS": ""
+   }
+  },
+  {
+   "name": "private ::1 None",
+   "env": {
+    "GAIUS_BRIDGE_HOST": "::1"
+   }
+  },
+  {
+   "name": "private ::1 1",
+   "env": {
+    "GAIUS_BRIDGE_HOST": "::1",
+    "GAIUS_ALLOW_PRIVATE_TARGETS": "1"
+   }
+  },
+  {
+   "name": "private ::1 0",
+   "env": {
+    "GAIUS_BRIDGE_HOST": "::1",
+    "GAIUS_ALLOW_PRIVATE_TARGETS": "0"
+   }
+  },
+  {
+   "name": "private ::1 ",
+   "env": {
+    "GAIUS_BRIDGE_HOST": "::1",
+    "GAIUS_ALLOW_PRIVATE_TARGETS": ""
+   }
+  },
+  {
+   "name": "private localhost None",
+   "env": {
+    "GAIUS_BRIDGE_HOST": "localhost"
+   }
+  },
+  {
+   "name": "private localhost 1",
+   "env": {
+    "GAIUS_BRIDGE_HOST": "localhost",
+    "GAIUS_ALLOW_PRIVATE_TARGETS": "1"
+   }
+  },
+  {
+   "name": "private localhost 0",
+   "env": {
+    "GAIUS_BRIDGE_HOST": "localhost",
+    "GAIUS_ALLOW_PRIVATE_TARGETS": "0"
+   }
+  },
+  {
+   "name": "private localhost ",
+   "env": {
+    "GAIUS_BRIDGE_HOST": "localhost",
+    "GAIUS_ALLOW_PRIVATE_TARGETS": ""
+   }
+  },
+  {
+   "name": "private 0.0.0.0 None",
+   "env": {
+    "GAIUS_BRIDGE_HOST": "0.0.0.0"
+   }
+  },
+  {
+   "name": "private 0.0.0.0 1",
+   "env": {
+    "GAIUS_BRIDGE_HOST": "0.0.0.0",
+    "GAIUS_ALLOW_PRIVATE_TARGETS": "1"
+   }
+  },
+  {
+   "name": "private 0.0.0.0 0",
+   "env": {
+    "GAIUS_BRIDGE_HOST": "0.0.0.0",
+    "GAIUS_ALLOW_PRIVATE_TARGETS": "0"
+   }
+  },
+  {
+   "name": "private 0.0.0.0 ",
+   "env": {
+    "GAIUS_BRIDGE_HOST": "0.0.0.0",
+    "GAIUS_ALLOW_PRIVATE_TARGETS": ""
+   }
+  },
+  {
+   "name": "private :: None",
+   "env": {
+    "GAIUS_BRIDGE_HOST": "::"
+   }
+  },
+  {
+   "name": "private :: 1",
+   "env": {
+    "GAIUS_BRIDGE_HOST": "::",
+    "GAIUS_ALLOW_PRIVATE_TARGETS": "1"
+   }
+  },
+  {
+   "name": "private :: 0",
+   "env": {
+    "GAIUS_BRIDGE_HOST": "::",
+    "GAIUS_ALLOW_PRIVATE_TARGETS": "0"
+   }
+  },
+  {
+   "name": "private :: ",
+   "env": {
+    "GAIUS_BRIDGE_HOST": "::",
+    "GAIUS_ALLOW_PRIVATE_TARGETS": ""
+   }
+  },
+  {
+   "name": "name 'Relay' len 5",
+   "env": {
+    "GAIUS_RELAY_NODE_NAME": "Relay"
+   }
+  },
+  {
+   "name": "name '  Padded  ' len 10",
+   "env": {
+    "GAIUS_RELAY_NODE_NAME": "  Padded  "
+   }
+  },
+  {
+   "name": "name '' len 0",
+   "env": {
+    "GAIUS_RELAY_NODE_NAME": ""
+   }
+  },
+  {
+   "name": "name '   ' len 3",
+   "env": {
+    "GAIUS_RELAY_NODE_NAME": "   "
+   }
+  },
+  {
+   "name": "name 'xxxxxxxxxxxx' len 80",
+   "env": {
+    "GAIUS_RELAY_NODE_NAME": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+   }
+  },
+  {
+   "name": "name 'xxxxxxxxxxxx' len 81",
+   "env": {
+    "GAIUS_RELAY_NODE_NAME": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+   }
+  },
+  {
+   "name": "name 'a\\nb' len 3",
+   "env": {
+    "GAIUS_RELAY_NODE_NAME": "a\nb"
+   }
+  },
+  {
+   "name": "name 'a\\rb' len 3",
+   "env": {
+    "GAIUS_RELAY_NODE_NAME": "a\rb"
+   }
+  },
+  {
+   "name": "name 'éééééééééééé' len 80",
+   "env": {
+    "GAIUS_RELAY_NODE_NAME": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé"
+   }
+  },
+  {
+   "name": "name '😀😀😀😀😀😀😀😀😀😀😀😀' len 40",
+   "env": {
+    "GAIUS_RELAY_NODE_NAME": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"
+   }
+  },
+  {
+   "name": "name '😀😀😀😀😀😀😀😀😀😀😀😀' len 41",
+   "env": {
+    "GAIUS_RELAY_NODE_NAME": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"
+   }
+  },
+  {
+   "name": "GAIUS_PROXY_KEEPALIVES='0'",
+   "env": {
+    "GAIUS_PROXY_KEEPALIVES": "0"
+   }
+  },
+  {
+   "name": "GAIUS_PROXY_KEEPALIVES='1'",
+   "env": {
+    "GAIUS_PROXY_KEEPALIVES": "1"
+   }
+  },
+  {
+   "name": "GAIUS_PROXY_KEEPALIVES='false'",
+   "env": {
+    "GAIUS_PROXY_KEEPALIVES": "false"
+   }
+  },
+  {
+   "name": "GAIUS_RELAY_SKIN_SHARING='1'",
+   "env": {
+    "GAIUS_RELAY_SKIN_SHARING": "1"
+   }
+  },
+  {
+   "name": "GAIUS_RELAY_SKIN_SHARING='true'",
+   "env": {
+    "GAIUS_RELAY_SKIN_SHARING": "true"
+   }
+  },
+  {
+   "name": "GAIUS_BRIDGE_TOKEN=''",
+   "env": {
+    "GAIUS_BRIDGE_TOKEN": ""
+   }
+  },
+  {
+   "name": "GAIUS_BRIDGE_TOKEN='secret'",
+   "env": {
+    "GAIUS_BRIDGE_TOKEN": "secret"
+   }
+  },
+  {
+   "name": "GAIUS_RELAY_REGISTRY_URL=''",
+   "env": {
+    "GAIUS_RELAY_REGISTRY_URL": ""
+   }
+  },
+  {
+   "name": "GAIUS_RELAY_REGISTRY_URL='   '",
+   "env": {
+    "GAIUS_RELAY_REGISTRY_URL": "   "
+   }
+  },
+  {
+   "name": "first error wins (ports before bridge port)",
+   "env": {
+    "GAIUS_ALLOWED_PORTS": "0",
+    "GAIUS_BRIDGE_PORT": "0"
+   }
+  },
+  {
+   "name": "first error wins (bridge port before name)",
+   "env": {
+    "GAIUS_BRIDGE_PORT": "x",
+    "GAIUS_RELAY_NODE_NAME": ""
+   }
+  }
+ ]
+}

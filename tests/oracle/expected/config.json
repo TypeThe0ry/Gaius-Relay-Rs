@@ -1,0 +1,4663 @@
+[
+ {
+  "name": "defaults",
+  "env": {},
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_BRIDGE_PORT=1",
+  "env": {
+   "GAIUS_BRIDGE_PORT": "1"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 1,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_BRIDGE_PORT=65535",
+  "env": {
+   "GAIUS_BRIDGE_PORT": "65535"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 65535,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_BRIDGE_PORT=0",
+  "env": {
+   "GAIUS_BRIDGE_PORT": "0"
+  },
+  "error": "Error: GAIUS_BRIDGE_PORT must be an integer between 1 and 65535"
+ },
+ {
+  "name": "GAIUS_BRIDGE_PORT=65536",
+  "env": {
+   "GAIUS_BRIDGE_PORT": "65536"
+  },
+  "error": "Error: GAIUS_BRIDGE_PORT must be an integer between 1 and 65535"
+ },
+ {
+  "name": "GAIUS_CONNECT_TIMEOUT_MS=100",
+  "env": {
+   "GAIUS_CONNECT_TIMEOUT_MS": "100"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 100,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_CONNECT_TIMEOUT_MS=60000",
+  "env": {
+   "GAIUS_CONNECT_TIMEOUT_MS": "60000"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 60000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_CONNECT_TIMEOUT_MS=99",
+  "env": {
+   "GAIUS_CONNECT_TIMEOUT_MS": "99"
+  },
+  "error": "Error: GAIUS_CONNECT_TIMEOUT_MS must be an integer between 100 and 60000"
+ },
+ {
+  "name": "GAIUS_CONNECT_TIMEOUT_MS=60001",
+  "env": {
+   "GAIUS_CONNECT_TIMEOUT_MS": "60001"
+  },
+  "error": "Error: GAIUS_CONNECT_TIMEOUT_MS must be an integer between 100 and 60000"
+ },
+ {
+  "name": "GAIUS_DNS_RETRY_ATTEMPTS=0",
+  "env": {
+   "GAIUS_DNS_RETRY_ATTEMPTS": "0"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 0,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_DNS_RETRY_ATTEMPTS=3",
+  "env": {
+   "GAIUS_DNS_RETRY_ATTEMPTS": "3"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 3,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_DNS_RETRY_ATTEMPTS=-1",
+  "env": {
+   "GAIUS_DNS_RETRY_ATTEMPTS": "-1"
+  },
+  "error": "Error: GAIUS_DNS_RETRY_ATTEMPTS must be an integer between 0 and 3"
+ },
+ {
+  "name": "GAIUS_DNS_RETRY_ATTEMPTS=4",
+  "env": {
+   "GAIUS_DNS_RETRY_ATTEMPTS": "4"
+  },
+  "error": "Error: GAIUS_DNS_RETRY_ATTEMPTS must be an integer between 0 and 3"
+ },
+ {
+  "name": "GAIUS_DNS_RETRY_DELAY_MS=0",
+  "env": {
+   "GAIUS_DNS_RETRY_DELAY_MS": "0"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 0,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_DNS_RETRY_DELAY_MS=500",
+  "env": {
+   "GAIUS_DNS_RETRY_DELAY_MS": "500"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 500,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_DNS_RETRY_DELAY_MS=-1",
+  "env": {
+   "GAIUS_DNS_RETRY_DELAY_MS": "-1"
+  },
+  "error": "Error: GAIUS_DNS_RETRY_DELAY_MS must be an integer between 0 and 500"
+ },
+ {
+  "name": "GAIUS_DNS_RETRY_DELAY_MS=501",
+  "env": {
+   "GAIUS_DNS_RETRY_DELAY_MS": "501"
+  },
+  "error": "Error: GAIUS_DNS_RETRY_DELAY_MS must be an integer between 0 and 500"
+ },
+ {
+  "name": "GAIUS_IDLE_TIMEOUT_MS=1000",
+  "env": {
+   "GAIUS_IDLE_TIMEOUT_MS": "1000"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 1000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_IDLE_TIMEOUT_MS=3600000",
+  "env": {
+   "GAIUS_IDLE_TIMEOUT_MS": "3600000"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 3600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_IDLE_TIMEOUT_MS=999",
+  "env": {
+   "GAIUS_IDLE_TIMEOUT_MS": "999"
+  },
+  "error": "Error: GAIUS_IDLE_TIMEOUT_MS must be an integer between 1000 and 3600000"
+ },
+ {
+  "name": "GAIUS_IDLE_TIMEOUT_MS=3600001",
+  "env": {
+   "GAIUS_IDLE_TIMEOUT_MS": "3600001"
+  },
+  "error": "Error: GAIUS_IDLE_TIMEOUT_MS must be an integer between 1000 and 3600000"
+ },
+ {
+  "name": "GAIUS_MAXIMUM_CONNECTIONS=1",
+  "env": {
+   "GAIUS_MAXIMUM_CONNECTIONS": "1"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_MAXIMUM_CONNECTIONS=100000",
+  "env": {
+   "GAIUS_MAXIMUM_CONNECTIONS": "100000"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 100000,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_MAXIMUM_CONNECTIONS=0",
+  "env": {
+   "GAIUS_MAXIMUM_CONNECTIONS": "0"
+  },
+  "error": "Error: GAIUS_MAXIMUM_CONNECTIONS must be an integer between 1 and 100000"
+ },
+ {
+  "name": "GAIUS_MAXIMUM_CONNECTIONS=100001",
+  "env": {
+   "GAIUS_MAXIMUM_CONNECTIONS": "100001"
+  },
+  "error": "Error: GAIUS_MAXIMUM_CONNECTIONS must be an integer between 1 and 100000"
+ },
+ {
+  "name": "GAIUS_MAXIMUM_FRAME_BYTES=1024",
+  "env": {
+   "GAIUS_MAXIMUM_FRAME_BYTES": "1024"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 1024,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_MAXIMUM_FRAME_BYTES=16777216",
+  "env": {
+   "GAIUS_MAXIMUM_FRAME_BYTES": "16777216"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_MAXIMUM_FRAME_BYTES=1023",
+  "env": {
+   "GAIUS_MAXIMUM_FRAME_BYTES": "1023"
+  },
+  "error": "Error: GAIUS_MAXIMUM_FRAME_BYTES must be an integer between 1024 and 16777216"
+ },
+ {
+  "name": "GAIUS_MAXIMUM_FRAME_BYTES=16777217",
+  "env": {
+   "GAIUS_MAXIMUM_FRAME_BYTES": "16777217"
+  },
+  "error": "Error: GAIUS_MAXIMUM_FRAME_BYTES must be an integer between 1024 and 16777216"
+ },
+ {
+  "name": "GAIUS_TARGET_AFFINITY_MS=1000",
+  "env": {
+   "GAIUS_TARGET_AFFINITY_MS": "1000"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 1000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_TARGET_AFFINITY_MS=3600000",
+  "env": {
+   "GAIUS_TARGET_AFFINITY_MS": "3600000"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 3600000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_TARGET_AFFINITY_MS=999",
+  "env": {
+   "GAIUS_TARGET_AFFINITY_MS": "999"
+  },
+  "error": "Error: GAIUS_TARGET_AFFINITY_MS must be an integer between 1000 and 3600000"
+ },
+ {
+  "name": "GAIUS_TARGET_AFFINITY_MS=3600001",
+  "env": {
+   "GAIUS_TARGET_AFFINITY_MS": "3600001"
+  },
+  "error": "Error: GAIUS_TARGET_AFFINITY_MS must be an integer between 1000 and 3600000"
+ },
+ {
+  "name": "GAIUS_MAXIMUM_TARGET_ROUTES=16",
+  "env": {
+   "GAIUS_MAXIMUM_TARGET_ROUTES": "16"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 16,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_MAXIMUM_TARGET_ROUTES=100000",
+  "env": {
+   "GAIUS_MAXIMUM_TARGET_ROUTES": "100000"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 100000,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_MAXIMUM_TARGET_ROUTES=15",
+  "env": {
+   "GAIUS_MAXIMUM_TARGET_ROUTES": "15"
+  },
+  "error": "Error: GAIUS_MAXIMUM_TARGET_ROUTES must be an integer between 16 and 100000"
+ },
+ {
+  "name": "GAIUS_MAXIMUM_TARGET_ROUTES=100001",
+  "env": {
+   "GAIUS_MAXIMUM_TARGET_ROUTES": "100001"
+  },
+  "error": "Error: GAIUS_MAXIMUM_TARGET_ROUTES must be an integer between 16 and 100000"
+ },
+ {
+  "name": "GAIUS_RESOURCE_PACK_CACHE_MS=0",
+  "env": {
+   "GAIUS_RESOURCE_PACK_CACHE_MS": "0"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 0,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_RESOURCE_PACK_CACHE_MS=86400000",
+  "env": {
+   "GAIUS_RESOURCE_PACK_CACHE_MS": "86400000"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 86400000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_RESOURCE_PACK_CACHE_MS=-1",
+  "env": {
+   "GAIUS_RESOURCE_PACK_CACHE_MS": "-1"
+  },
+  "error": "Error: GAIUS_RESOURCE_PACK_CACHE_MS must be an integer between 0 and 86400000"
+ },
+ {
+  "name": "GAIUS_RESOURCE_PACK_CACHE_MS=86400001",
+  "env": {
+   "GAIUS_RESOURCE_PACK_CACHE_MS": "86400001"
+  },
+  "error": "Error: GAIUS_RESOURCE_PACK_CACHE_MS must be an integer between 0 and 86400000"
+ },
+ {
+  "name": "GAIUS_RESOURCE_PACK_HEADERS_TIMEOUT_MS=1000",
+  "env": {
+   "GAIUS_RESOURCE_PACK_HEADERS_TIMEOUT_MS": "1000"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 1000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_RESOURCE_PACK_HEADERS_TIMEOUT_MS=120000",
+  "env": {
+   "GAIUS_RESOURCE_PACK_HEADERS_TIMEOUT_MS": "120000"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 120000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_RESOURCE_PACK_HEADERS_TIMEOUT_MS=999",
+  "env": {
+   "GAIUS_RESOURCE_PACK_HEADERS_TIMEOUT_MS": "999"
+  },
+  "error": "Error: GAIUS_RESOURCE_PACK_HEADERS_TIMEOUT_MS must be an integer between 1000 and 120000"
+ },
+ {
+  "name": "GAIUS_RESOURCE_PACK_HEADERS_TIMEOUT_MS=120001",
+  "env": {
+   "GAIUS_RESOURCE_PACK_HEADERS_TIMEOUT_MS": "120001"
+  },
+  "error": "Error: GAIUS_RESOURCE_PACK_HEADERS_TIMEOUT_MS must be an integer between 1000 and 120000"
+ },
+ {
+  "name": "GAIUS_RESOURCE_PACK_BODY_IDLE_TIMEOUT_MS=1000",
+  "env": {
+   "GAIUS_RESOURCE_PACK_BODY_IDLE_TIMEOUT_MS": "1000"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 1000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_RESOURCE_PACK_BODY_IDLE_TIMEOUT_MS=120000",
+  "env": {
+   "GAIUS_RESOURCE_PACK_BODY_IDLE_TIMEOUT_MS": "120000"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 120000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_RESOURCE_PACK_BODY_IDLE_TIMEOUT_MS=999",
+  "env": {
+   "GAIUS_RESOURCE_PACK_BODY_IDLE_TIMEOUT_MS": "999"
+  },
+  "error": "Error: GAIUS_RESOURCE_PACK_BODY_IDLE_TIMEOUT_MS must be an integer between 1000 and 120000"
+ },
+ {
+  "name": "GAIUS_RESOURCE_PACK_BODY_IDLE_TIMEOUT_MS=120001",
+  "env": {
+   "GAIUS_RESOURCE_PACK_BODY_IDLE_TIMEOUT_MS": "120001"
+  },
+  "error": "Error: GAIUS_RESOURCE_PACK_BODY_IDLE_TIMEOUT_MS must be an integer between 1000 and 120000"
+ },
+ {
+  "name": "GAIUS_RESOURCE_PACK_OVERALL_TIMEOUT_MS=5000",
+  "env": {
+   "GAIUS_RESOURCE_PACK_OVERALL_TIMEOUT_MS": "5000"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 5000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_RESOURCE_PACK_OVERALL_TIMEOUT_MS=120000",
+  "env": {
+   "GAIUS_RESOURCE_PACK_OVERALL_TIMEOUT_MS": "120000"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 120000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_RESOURCE_PACK_OVERALL_TIMEOUT_MS=4999",
+  "env": {
+   "GAIUS_RESOURCE_PACK_OVERALL_TIMEOUT_MS": "4999"
+  },
+  "error": "Error: GAIUS_RESOURCE_PACK_OVERALL_TIMEOUT_MS must be an integer between 5000 and 120000"
+ },
+ {
+  "name": "GAIUS_RESOURCE_PACK_OVERALL_TIMEOUT_MS=120001",
+  "env": {
+   "GAIUS_RESOURCE_PACK_OVERALL_TIMEOUT_MS": "120001"
+  },
+  "error": "Error: GAIUS_RESOURCE_PACK_OVERALL_TIMEOUT_MS must be an integer between 5000 and 120000"
+ },
+ {
+  "name": "GAIUS_RESOURCE_PACK_STREAM_OVERALL_TIMEOUT_MS=5000",
+  "env": {
+   "GAIUS_RESOURCE_PACK_STREAM_OVERALL_TIMEOUT_MS": "5000"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 5000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_RESOURCE_PACK_STREAM_OVERALL_TIMEOUT_MS=600000",
+  "env": {
+   "GAIUS_RESOURCE_PACK_STREAM_OVERALL_TIMEOUT_MS": "600000"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 600000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_RESOURCE_PACK_STREAM_OVERALL_TIMEOUT_MS=4999",
+  "env": {
+   "GAIUS_RESOURCE_PACK_STREAM_OVERALL_TIMEOUT_MS": "4999"
+  },
+  "error": "Error: GAIUS_RESOURCE_PACK_STREAM_OVERALL_TIMEOUT_MS must be an integer between 5000 and 600000"
+ },
+ {
+  "name": "GAIUS_RESOURCE_PACK_STREAM_OVERALL_TIMEOUT_MS=600001",
+  "env": {
+   "GAIUS_RESOURCE_PACK_STREAM_OVERALL_TIMEOUT_MS": "600001"
+  },
+  "error": "Error: GAIUS_RESOURCE_PACK_STREAM_OVERALL_TIMEOUT_MS must be an integer between 5000 and 600000"
+ },
+ {
+  "name": "GAIUS_RESOURCE_PACK_CACHE_BYTES=0",
+  "env": {
+   "GAIUS_RESOURCE_PACK_CACHE_BYTES": "0"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 0,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_RESOURCE_PACK_CACHE_BYTES=4294967296",
+  "env": {
+   "GAIUS_RESOURCE_PACK_CACHE_BYTES": "4294967296"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 4294967296,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_RESOURCE_PACK_CACHE_BYTES=-1",
+  "env": {
+   "GAIUS_RESOURCE_PACK_CACHE_BYTES": "-1"
+  },
+  "error": "Error: GAIUS_RESOURCE_PACK_CACHE_BYTES must be an integer between 0 and 4294967296"
+ },
+ {
+  "name": "GAIUS_RESOURCE_PACK_CACHE_BYTES=4294967297",
+  "env": {
+   "GAIUS_RESOURCE_PACK_CACHE_BYTES": "4294967297"
+  },
+  "error": "Error: GAIUS_RESOURCE_PACK_CACHE_BYTES must be an integer between 0 and 4294967296"
+ },
+ {
+  "name": "GAIUS_RESOURCE_PACK_CACHE_ENTRIES=0",
+  "env": {
+   "GAIUS_RESOURCE_PACK_CACHE_ENTRIES": "0"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 0,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_RESOURCE_PACK_CACHE_ENTRIES=4096",
+  "env": {
+   "GAIUS_RESOURCE_PACK_CACHE_ENTRIES": "4096"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 4096,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_RESOURCE_PACK_CACHE_ENTRIES=-1",
+  "env": {
+   "GAIUS_RESOURCE_PACK_CACHE_ENTRIES": "-1"
+  },
+  "error": "Error: GAIUS_RESOURCE_PACK_CACHE_ENTRIES must be an integer between 0 and 4096"
+ },
+ {
+  "name": "GAIUS_RESOURCE_PACK_CACHE_ENTRIES=4097",
+  "env": {
+   "GAIUS_RESOURCE_PACK_CACHE_ENTRIES": "4097"
+  },
+  "error": "Error: GAIUS_RESOURCE_PACK_CACHE_ENTRIES must be an integer between 0 and 4096"
+ },
+ {
+  "name": "coerce ''",
+  "env": {
+   "GAIUS_DNS_RETRY_DELAY_MS": ""
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 0,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "coerce ' 42 '",
+  "env": {
+   "GAIUS_DNS_RETRY_DELAY_MS": " 42 "
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 42,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "coerce '\\ufeff42'",
+  "env": {
+   "GAIUS_DNS_RETRY_DELAY_MS": "﻿42"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 42,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "coerce '0x10'",
+  "env": {
+   "GAIUS_DNS_RETRY_DELAY_MS": "0x10"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 16,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "coerce '0o7'",
+  "env": {
+   "GAIUS_DNS_RETRY_DELAY_MS": "0o7"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 7,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "coerce '0b1'",
+  "env": {
+   "GAIUS_DNS_RETRY_DELAY_MS": "0b1"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 1,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "coerce '1e3'",
+  "env": {
+   "GAIUS_IDLE_TIMEOUT_MS": "1e3"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 1000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "coerce '4.5'",
+  "env": {
+   "GAIUS_IDLE_TIMEOUT_MS": "4.5"
+  },
+  "error": "Error: GAIUS_IDLE_TIMEOUT_MS must be an integer between 1000 and 3600000"
+ },
+ {
+  "name": "coerce 'abc'",
+  "env": {
+   "GAIUS_IDLE_TIMEOUT_MS": "abc"
+  },
+  "error": "Error: GAIUS_IDLE_TIMEOUT_MS must be an integer between 1000 and 3600000"
+ },
+ {
+  "name": "coerce '-0'",
+  "env": {
+   "GAIUS_DNS_RETRY_DELAY_MS": "-0"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 0,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "coerce '+5'",
+  "env": {
+   "GAIUS_DNS_RETRY_DELAY_MS": "+5"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 5,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "coerce 'Infinity'",
+  "env": {
+   "GAIUS_IDLE_TIMEOUT_MS": "Infinity"
+  },
+  "error": "Error: GAIUS_IDLE_TIMEOUT_MS must be an integer between 1000 and 3600000"
+ },
+ {
+  "name": "coerce '1_0'",
+  "env": {
+   "GAIUS_IDLE_TIMEOUT_MS": "1_0"
+  },
+  "error": "Error: GAIUS_IDLE_TIMEOUT_MS must be an integer between 1000 and 3600000"
+ },
+ {
+  "name": "coerce '\\xa07'",
+  "env": {
+   "GAIUS_IDLE_TIMEOUT_MS": " 7"
+  },
+  "error": "Error: GAIUS_IDLE_TIMEOUT_MS must be an integer between 1000 and 3600000"
+ },
+ {
+  "name": "coerce '\\x8512'",
+  "env": {
+   "GAIUS_IDLE_TIMEOUT_MS": "12"
+  },
+  "error": "Error: GAIUS_IDLE_TIMEOUT_MS must be an integer between 1000 and 3600000"
+ },
+ {
+  "name": "ports '*'",
+  "env": {
+   "GAIUS_ALLOWED_PORTS": "*"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowedPorts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "allowedResourcePackPorts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "rp ports '*'",
+  "env": {
+   "GAIUS_ALLOWED_RESOURCE_PACK_PORTS": "*",
+   "GAIUS_ALLOWED_PORTS": "25565"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowedPorts": [
+    {
+     "min": 25565,
+     "max": 25565
+    }
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "allowedResourcePackPorts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "ports '25565'",
+  "env": {
+   "GAIUS_ALLOWED_PORTS": "25565"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowedPorts": [
+    {
+     "min": 25565,
+     "max": 25565
+    }
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "allowedResourcePackPorts": [
+    {
+     "min": 25565,
+     "max": 25565
+    }
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "rp ports '25565'",
+  "env": {
+   "GAIUS_ALLOWED_RESOURCE_PACK_PORTS": "25565",
+   "GAIUS_ALLOWED_PORTS": "25565"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowedPorts": [
+    {
+     "min": 25565,
+     "max": 25565
+    }
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "allowedResourcePackPorts": [
+    {
+     "min": 25565,
+     "max": 25565
+    }
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "ports '1-1024, 25565 ,*'",
+  "env": {
+   "GAIUS_ALLOWED_PORTS": "1-1024, 25565 ,*"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowedPorts": [
+    {
+     "min": 1,
+     "max": 1024
+    },
+    {
+     "min": 25565,
+     "max": 25565
+    },
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "allowedResourcePackPorts": [
+    {
+     "min": 1,
+     "max": 1024
+    },
+    {
+     "min": 25565,
+     "max": 25565
+    },
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "rp ports '1-1024, 25565 ,*'",
+  "env": {
+   "GAIUS_ALLOWED_RESOURCE_PACK_PORTS": "1-1024, 25565 ,*",
+   "GAIUS_ALLOWED_PORTS": "25565"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowedPorts": [
+    {
+     "min": 25565,
+     "max": 25565
+    }
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "allowedResourcePackPorts": [
+    {
+     "min": 1,
+     "max": 1024
+    },
+    {
+     "min": 25565,
+     "max": 25565
+    },
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "ports ''",
+  "env": {
+   "GAIUS_ALLOWED_PORTS": ""
+  },
+  "error": "Error: GAIUS_ALLOWED_PORTS must list ports, ranges (low-high) or *"
+ },
+ {
+  "name": "rp ports ''",
+  "env": {
+   "GAIUS_ALLOWED_RESOURCE_PACK_PORTS": "",
+   "GAIUS_ALLOWED_PORTS": "25565"
+  },
+  "error": "Error: GAIUS_ALLOWED_RESOURCE_PACK_PORTS must list ports, ranges (low-high) or *"
+ },
+ {
+  "name": "ports ',, ,'",
+  "env": {
+   "GAIUS_ALLOWED_PORTS": ",, ,"
+  },
+  "error": "Error: GAIUS_ALLOWED_PORTS must list ports, ranges (low-high) or *"
+ },
+ {
+  "name": "rp ports ',, ,'",
+  "env": {
+   "GAIUS_ALLOWED_RESOURCE_PACK_PORTS": ",, ,",
+   "GAIUS_ALLOWED_PORTS": "25565"
+  },
+  "error": "Error: GAIUS_ALLOWED_RESOURCE_PACK_PORTS must list ports, ranges (low-high) or *"
+ },
+ {
+  "name": "ports '0'",
+  "env": {
+   "GAIUS_ALLOWED_PORTS": "0"
+  },
+  "error": "Error: GAIUS_ALLOWED_PORTS entry \"0\" must be a port, a range low-high within 1-65535, or *"
+ },
+ {
+  "name": "rp ports '0'",
+  "env": {
+   "GAIUS_ALLOWED_RESOURCE_PACK_PORTS": "0",
+   "GAIUS_ALLOWED_PORTS": "25565"
+  },
+  "error": "Error: GAIUS_ALLOWED_RESOURCE_PACK_PORTS entry \"0\" must be a port, a range low-high within 1-65535, or *"
+ },
+ {
+  "name": "ports '65536'",
+  "env": {
+   "GAIUS_ALLOWED_PORTS": "65536"
+  },
+  "error": "Error: GAIUS_ALLOWED_PORTS entry \"65536\" must be a port, a range low-high within 1-65535, or *"
+ },
+ {
+  "name": "rp ports '65536'",
+  "env": {
+   "GAIUS_ALLOWED_RESOURCE_PACK_PORTS": "65536",
+   "GAIUS_ALLOWED_PORTS": "25565"
+  },
+  "error": "Error: GAIUS_ALLOWED_RESOURCE_PACK_PORTS entry \"65536\" must be a port, a range low-high within 1-65535, or *"
+ },
+ {
+  "name": "ports '10-5'",
+  "env": {
+   "GAIUS_ALLOWED_PORTS": "10-5"
+  },
+  "error": "Error: GAIUS_ALLOWED_PORTS entry \"10-5\" must be a port, a range low-high within 1-65535, or *"
+ },
+ {
+  "name": "rp ports '10-5'",
+  "env": {
+   "GAIUS_ALLOWED_RESOURCE_PACK_PORTS": "10-5",
+   "GAIUS_ALLOWED_PORTS": "25565"
+  },
+  "error": "Error: GAIUS_ALLOWED_RESOURCE_PACK_PORTS entry \"10-5\" must be a port, a range low-high within 1-65535, or *"
+ },
+ {
+  "name": "ports 'a'",
+  "env": {
+   "GAIUS_ALLOWED_PORTS": "a"
+  },
+  "error": "Error: GAIUS_ALLOWED_PORTS entry \"a\" must be a port, a range low-high within 1-65535, or *"
+ },
+ {
+  "name": "rp ports 'a'",
+  "env": {
+   "GAIUS_ALLOWED_RESOURCE_PACK_PORTS": "a",
+   "GAIUS_ALLOWED_PORTS": "25565"
+  },
+  "error": "Error: GAIUS_ALLOWED_RESOURCE_PACK_PORTS entry \"a\" must be a port, a range low-high within 1-65535, or *"
+ },
+ {
+  "name": "ports '123456'",
+  "env": {
+   "GAIUS_ALLOWED_PORTS": "123456"
+  },
+  "error": "Error: GAIUS_ALLOWED_PORTS entry \"123456\" must be a port, a range low-high within 1-65535, or *"
+ },
+ {
+  "name": "rp ports '123456'",
+  "env": {
+   "GAIUS_ALLOWED_RESOURCE_PACK_PORTS": "123456",
+   "GAIUS_ALLOWED_PORTS": "25565"
+  },
+  "error": "Error: GAIUS_ALLOWED_RESOURCE_PACK_PORTS entry \"123456\" must be a port, a range low-high within 1-65535, or *"
+ },
+ {
+  "name": "ports '1-2-3'",
+  "env": {
+   "GAIUS_ALLOWED_PORTS": "1-2-3"
+  },
+  "error": "Error: GAIUS_ALLOWED_PORTS entry \"1-2-3\" must be a port, a range low-high within 1-65535, or *"
+ },
+ {
+  "name": "rp ports '1-2-3'",
+  "env": {
+   "GAIUS_ALLOWED_RESOURCE_PACK_PORTS": "1-2-3",
+   "GAIUS_ALLOWED_PORTS": "25565"
+  },
+  "error": "Error: GAIUS_ALLOWED_RESOURCE_PACK_PORTS entry \"1-2-3\" must be a port, a range low-high within 1-65535, or *"
+ },
+ {
+  "name": "ports ' 80 '",
+  "env": {
+   "GAIUS_ALLOWED_PORTS": " 80 "
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowedPorts": [
+    {
+     "min": 80,
+     "max": 80
+    }
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "allowedResourcePackPorts": [
+    {
+     "min": 80,
+     "max": 80
+    }
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "rp ports ' 80 '",
+  "env": {
+   "GAIUS_ALLOWED_RESOURCE_PACK_PORTS": " 80 ",
+   "GAIUS_ALLOWED_PORTS": "25565"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowedPorts": [
+    {
+     "min": 25565,
+     "max": 25565
+    }
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "allowedResourcePackPorts": [
+    {
+     "min": 80,
+     "max": 80
+    }
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "hosts 'a.example, ,b.example'",
+  "env": {
+   "GAIUS_ALLOWED_HOSTS": "a.example, ,b.example"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "a.example",
+    "b.example"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "a.example",
+    "b.example"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "origins 'a.example, ,b.example'",
+  "env": {
+   "GAIUS_ALLOWED_ORIGINS": "a.example, ,b.example"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "a.example",
+    "b.example"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "rp hosts 'a.example, ,b.example'",
+  "env": {
+   "GAIUS_ALLOWED_RESOURCE_PACK_HOSTS": "a.example, ,b.example"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "a.example",
+    "b.example"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "hosts ''",
+  "env": {
+   "GAIUS_ALLOWED_HOSTS": ""
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "origins ''",
+  "env": {
+   "GAIUS_ALLOWED_ORIGINS": ""
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "rp hosts ''",
+  "env": {
+   "GAIUS_ALLOWED_RESOURCE_PACK_HOSTS": ""
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "hosts '*'",
+  "env": {
+   "GAIUS_ALLOWED_HOSTS": "*"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "origins '*'",
+  "env": {
+   "GAIUS_ALLOWED_ORIGINS": "*"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "*"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "rp hosts '*'",
+  "env": {
+   "GAIUS_ALLOWED_RESOURCE_PACK_HOSTS": "*"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "hosts ', '",
+  "env": {
+   "GAIUS_ALLOWED_HOSTS": ", "
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "origins ', '",
+  "env": {
+   "GAIUS_ALLOWED_ORIGINS": ", "
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "rp hosts ', '",
+  "env": {
+   "GAIUS_ALLOWED_RESOURCE_PACK_HOSTS": ", "
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "private 127.0.0.1 None",
+  "env": {
+   "GAIUS_BRIDGE_HOST": "127.0.0.1"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "private 127.0.0.1 1",
+  "env": {
+   "GAIUS_BRIDGE_HOST": "127.0.0.1",
+   "GAIUS_ALLOW_PRIVATE_TARGETS": "1"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "private 127.0.0.1 0",
+  "env": {
+   "GAIUS_BRIDGE_HOST": "127.0.0.1",
+   "GAIUS_ALLOW_PRIVATE_TARGETS": "0"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": false,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "private 127.0.0.1 ",
+  "env": {
+   "GAIUS_BRIDGE_HOST": "127.0.0.1",
+   "GAIUS_ALLOW_PRIVATE_TARGETS": ""
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": false,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "private ::1 None",
+  "env": {
+   "GAIUS_BRIDGE_HOST": "::1"
+  },
+  "value": {
+   "listenHost": "::1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "private ::1 1",
+  "env": {
+   "GAIUS_BRIDGE_HOST": "::1",
+   "GAIUS_ALLOW_PRIVATE_TARGETS": "1"
+  },
+  "value": {
+   "listenHost": "::1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "private ::1 0",
+  "env": {
+   "GAIUS_BRIDGE_HOST": "::1",
+   "GAIUS_ALLOW_PRIVATE_TARGETS": "0"
+  },
+  "value": {
+   "listenHost": "::1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": false,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "private ::1 ",
+  "env": {
+   "GAIUS_BRIDGE_HOST": "::1",
+   "GAIUS_ALLOW_PRIVATE_TARGETS": ""
+  },
+  "value": {
+   "listenHost": "::1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": false,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "private localhost None",
+  "env": {
+   "GAIUS_BRIDGE_HOST": "localhost"
+  },
+  "value": {
+   "listenHost": "localhost",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "private localhost 1",
+  "env": {
+   "GAIUS_BRIDGE_HOST": "localhost",
+   "GAIUS_ALLOW_PRIVATE_TARGETS": "1"
+  },
+  "value": {
+   "listenHost": "localhost",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "private localhost 0",
+  "env": {
+   "GAIUS_BRIDGE_HOST": "localhost",
+   "GAIUS_ALLOW_PRIVATE_TARGETS": "0"
+  },
+  "value": {
+   "listenHost": "localhost",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": false,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "private localhost ",
+  "env": {
+   "GAIUS_BRIDGE_HOST": "localhost",
+   "GAIUS_ALLOW_PRIVATE_TARGETS": ""
+  },
+  "value": {
+   "listenHost": "localhost",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": false,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "private 0.0.0.0 None",
+  "env": {
+   "GAIUS_BRIDGE_HOST": "0.0.0.0"
+  },
+  "value": {
+   "listenHost": "0.0.0.0",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": false,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "private 0.0.0.0 1",
+  "env": {
+   "GAIUS_BRIDGE_HOST": "0.0.0.0",
+   "GAIUS_ALLOW_PRIVATE_TARGETS": "1"
+  },
+  "value": {
+   "listenHost": "0.0.0.0",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "private 0.0.0.0 0",
+  "env": {
+   "GAIUS_BRIDGE_HOST": "0.0.0.0",
+   "GAIUS_ALLOW_PRIVATE_TARGETS": "0"
+  },
+  "value": {
+   "listenHost": "0.0.0.0",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": false,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "private 0.0.0.0 ",
+  "env": {
+   "GAIUS_BRIDGE_HOST": "0.0.0.0",
+   "GAIUS_ALLOW_PRIVATE_TARGETS": ""
+  },
+  "value": {
+   "listenHost": "0.0.0.0",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": false,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "private :: None",
+  "env": {
+   "GAIUS_BRIDGE_HOST": "::"
+  },
+  "value": {
+   "listenHost": "::",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": false,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "private :: 1",
+  "env": {
+   "GAIUS_BRIDGE_HOST": "::",
+   "GAIUS_ALLOW_PRIVATE_TARGETS": "1"
+  },
+  "value": {
+   "listenHost": "::",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "private :: 0",
+  "env": {
+   "GAIUS_BRIDGE_HOST": "::",
+   "GAIUS_ALLOW_PRIVATE_TARGETS": "0"
+  },
+  "value": {
+   "listenHost": "::",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": false,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "private :: ",
+  "env": {
+   "GAIUS_BRIDGE_HOST": "::",
+   "GAIUS_ALLOW_PRIVATE_TARGETS": ""
+  },
+  "value": {
+   "listenHost": "::",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": false,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "name 'Relay' len 5",
+  "env": {
+   "GAIUS_RELAY_NODE_NAME": "Relay"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Relay"
+  }
+ },
+ {
+  "name": "name '  Padded  ' len 10",
+  "env": {
+   "GAIUS_RELAY_NODE_NAME": "  Padded  "
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Padded"
+  }
+ },
+ {
+  "name": "name '' len 0",
+  "env": {
+   "GAIUS_RELAY_NODE_NAME": ""
+  },
+  "error": "Error: GAIUS_RELAY_NODE_NAME must be a non-empty single-line value of at most 80 chars"
+ },
+ {
+  "name": "name '   ' len 3",
+  "env": {
+   "GAIUS_RELAY_NODE_NAME": "   "
+  },
+  "error": "Error: GAIUS_RELAY_NODE_NAME must be a non-empty single-line value of at most 80 chars"
+ },
+ {
+  "name": "name 'xxxxxxxxxxxx' len 80",
+  "env": {
+   "GAIUS_RELAY_NODE_NAME": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  }
+ },
+ {
+  "name": "name 'xxxxxxxxxxxx' len 81",
+  "env": {
+   "GAIUS_RELAY_NODE_NAME": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  "error": "Error: GAIUS_RELAY_NODE_NAME must be a non-empty single-line value of at most 80 chars"
+ },
+ {
+  "name": "name 'a\\nb' len 3",
+  "env": {
+   "GAIUS_RELAY_NODE_NAME": "a\nb"
+  },
+  "error": "Error: GAIUS_RELAY_NODE_NAME must be a non-empty single-line value of at most 80 chars"
+ },
+ {
+  "name": "name 'a\\rb' len 3",
+  "env": {
+   "GAIUS_RELAY_NODE_NAME": "a\rb"
+  },
+  "error": "Error: GAIUS_RELAY_NODE_NAME must be a non-empty single-line value of at most 80 chars"
+ },
+ {
+  "name": "name 'éééééééééééé' len 80",
+  "env": {
+   "GAIUS_RELAY_NODE_NAME": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé"
+  }
+ },
+ {
+  "name": "name '😀😀😀😀😀😀😀😀😀😀😀😀' len 40",
+  "env": {
+   "GAIUS_RELAY_NODE_NAME": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"
+  }
+ },
+ {
+  "name": "name '😀😀😀😀😀😀😀😀😀😀😀😀' len 41",
+  "env": {
+   "GAIUS_RELAY_NODE_NAME": "😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀😀"
+  },
+  "error": "Error: GAIUS_RELAY_NODE_NAME must be a non-empty single-line value of at most 80 chars"
+ },
+ {
+  "name": "GAIUS_PROXY_KEEPALIVES='0'",
+  "env": {
+   "GAIUS_PROXY_KEEPALIVES": "0"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": false,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_PROXY_KEEPALIVES='1'",
+  "env": {
+   "GAIUS_PROXY_KEEPALIVES": "1"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_PROXY_KEEPALIVES='false'",
+  "env": {
+   "GAIUS_PROXY_KEEPALIVES": "false"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_RELAY_SKIN_SHARING='1'",
+  "env": {
+   "GAIUS_RELAY_SKIN_SHARING": "1"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": true,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_RELAY_SKIN_SHARING='true'",
+  "env": {
+   "GAIUS_RELAY_SKIN_SHARING": "true"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_BRIDGE_TOKEN=''",
+  "env": {
+   "GAIUS_BRIDGE_TOKEN": ""
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "accessToken": "",
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_BRIDGE_TOKEN='secret'",
+  "env": {
+   "GAIUS_BRIDGE_TOKEN": "secret"
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "accessToken": "secret",
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_RELAY_REGISTRY_URL=''",
+  "env": {
+   "GAIUS_RELAY_REGISTRY_URL": ""
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "GAIUS_RELAY_REGISTRY_URL='   '",
+  "env": {
+   "GAIUS_RELAY_REGISTRY_URL": "   "
+  },
+  "value": {
+   "listenHost": "127.0.0.1",
+   "listenPort": 8080,
+   "allowedOrigins": [
+    "http://localhost:5173",
+    "http://127.0.0.1:5173",
+    "http://localhost:8780",
+    "http://127.0.0.1:8780",
+    "http://localhost:8781",
+    "http://127.0.0.1:8781"
+   ],
+   "allowedHosts": [
+    "*"
+   ],
+   "allowPrivateTargets": true,
+   "allowedResourcePackHosts": [
+    "*"
+   ],
+   "connectTimeoutMs": 10000,
+   "dnsRetryAttempts": 2,
+   "dnsRetryDelayMs": 75,
+   "idleTimeoutMs": 600000,
+   "maximumConnections": 1024,
+   "maximumFrameBytes": 16777216,
+   "targetAffinityMs": 300000,
+   "maximumTargetRoutes": 4096,
+   "resourcePackCacheMs": 300000,
+   "resourcePackHeadersTimeoutMs": 15000,
+   "resourcePackBodyIdleTimeoutMs": 15000,
+   "resourcePackOverallTimeoutMs": 110000,
+   "resourcePackStreamOverallTimeoutMs": 300000,
+   "maximumResourcePackCacheBytes": 536870912,
+   "maximumResourcePackCacheEntries": 64,
+   "proxyKeepAlives": true,
+   "relaySkinSharing": false,
+   "relayName": "Gaius Translator Node"
+  }
+ },
+ {
+  "name": "first error wins (ports before bridge port)",
+  "env": {
+   "GAIUS_ALLOWED_PORTS": "0",
+   "GAIUS_BRIDGE_PORT": "0"
+  },
+  "error": "Error: GAIUS_ALLOWED_PORTS entry \"0\" must be a port, a range low-high within 1-65535, or *"
+ },
+ {
+  "name": "first error wins (bridge port before name)",
+  "env": {
+   "GAIUS_BRIDGE_PORT": "x",
+   "GAIUS_RELAY_NODE_NAME": ""
+  },
+  "error": "Error: GAIUS_BRIDGE_PORT must be an integer between 1 and 65535"
+ }
+]

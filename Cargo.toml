@@ -1,0 +1,60 @@
+[package]
+name = "relay-node-rs"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Rust port of the Gaius RelayNode (WebSocket-to-TCP Minecraft relay)"
+license = "MIT"
+publish = false
+
+[[bin]]
+name = "relay-node-rs"
+path = "src/main.rs"
+
+[features]
+default = []
+# GAIUS_DNS_TEST_* fixtures. Never enabled in release images.
+test-hooks = []
+
+[dependencies]
+base64 = "0.22"
+bytes = "1"
+futures-util = { version = "0.3", default-features = false, features = ["sink", "std"] }
+hickory-resolver = { version = "0.25", default-features = false, features = ["tokio", "system-config"] }
+http-body-util = "0.1"
+hyper = { version = "1", features = ["http1", "server"] }
+hyper-util = { version = "0.1", features = ["tokio"] }
+libc = "0.2"
+md-5 = "0.10"
+rand = { version = "0.9", default-features = false, features = ["std", "std_rng", "os_rng", "thread_rng"] }
+reqwest = { version = "0.12", default-features = false, features = ["rustls-tls-webpki-roots-no-provider", "stream"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+sha1 = "0.10"
+socket2 = { version = "0.6", features = ["all"] }
+subtle = "2"
+thiserror = "2"
+tikv-jemalloc-ctl = { version = "0.6", features = ["stats"] }
+tikv-jemallocator = "0.6"
+tokio = { version = "1", features = ["rt-multi-thread", "net", "io-util", "time", "sync", "macros", "signal", "fs", "io-std"] }
+tokio-tungstenite = { version = "0.28", default-features = false, features = ["handshake"] }
+url = "2"
+uuid = { version = "1", features = ["v4"] }
+
+[dev-dependencies]
+proptest = "1"
+tokio = { version = "1", features = ["test-util"] }
+
+[lints.rust]
+unsafe_code = "deny"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = "symbols"
+panic = "unwind"
