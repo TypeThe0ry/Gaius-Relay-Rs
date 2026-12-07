@@ -1,0 +1,11 @@
+# Coverage is informational: reported on each commit, never a required check.
+coverage:
+  status:
+    project:
+      default:
+        informational: true
+    patch:
+      default:
+        informational: true
+
+comment: false
