@@ -1,5 +1,7 @@
 # Gaius-Relay-Rs
 
+[![CI](https://github.com/pentatonick/Gaius-Relay-Rs/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/pentatonick/Gaius-Relay-Rs/actions/workflows/ci.yml)
+
 `relay-node-rs` is a Rust port of the Gaius RelayNode, the service that sits between Gaius browser Minecraft
 clients and ordinary Minecraft Java servers.
 
