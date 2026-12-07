@@ -48,3 +48,32 @@ jobs:
 
       - name: Release build
         run: cargo build --release --locked
+
+  coverage:
+    name: Coverage (informational)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      # rust-toolchain.toml pins 1.99.0; rustup installs it on first cargo use.
+      - name: Install Rust toolchain
+        run: cargo --version
+
+      - name: Install llvm-tools
+        run: rustup component add llvm-tools-preview
+
+      - uses: taiki-e/install-action@cargo-llvm-cov
+
+      - uses: Swatinem/rust-cache@v2
+
+      # No --fail-under flags: this job reports a number and never fails on it.
+      - name: Generate coverage
+        run: cargo llvm-cov --all-features --locked --lcov --output-path lcov.info
+
+      - name: Upload to Codecov
+        uses: codecov/codecov-action@v5
+        with:
+          files: lcov.info
+          token: ${{ secrets.CODECOV_TOKEN }}
+          fail_ci_if_error: false
