@@ -1,0 +1,6200 @@
+{
+ "isOriginAllowed": [
+  {
+   "origin": "http://a",
+   "list": [
+    "http://a"
+   ],
+   "value": true
+  },
+  {
+   "origin": "http://b",
+   "list": [
+    "http://a"
+   ],
+   "value": false
+  },
+  {
+   "origin": null,
+   "list": [
+    "http://a"
+   ],
+   "value": false
+  },
+  {
+   "origin": null,
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "origin": "x",
+   "list": [
+    "*",
+    "http://a"
+   ],
+   "value": true
+  },
+  {
+   "origin": "http://A",
+   "list": [
+    "http://a"
+   ],
+   "value": false
+  }
+ ],
+ "isHostAllowed": [
+  {
+   "host": "Example.COM.",
+   "list": [
+    "example.com"
+   ],
+   "value": true
+  },
+  {
+   "host": "a.example.com",
+   "list": [
+    "*.example.com"
+   ],
+   "value": true
+  },
+  {
+   "host": "example.com",
+   "list": [
+    "*.example.com"
+   ],
+   "value": false
+  },
+  {
+   "host": ".example.com",
+   "list": [
+    "*.example.com"
+   ],
+   "value": false
+  },
+  {
+   "host": "[::1]",
+   "list": [
+    "::1"
+   ],
+   "value": true
+  },
+  {
+   "host": "x",
+   "list": [
+    " * "
+   ],
+   "value": true
+  },
+  {
+   "host": "  host ",
+   "list": [
+    "HOST."
+   ],
+   "value": true
+  },
+  {
+   "host": "evil.com",
+   "list": [],
+   "value": false
+  },
+  {
+   "host": "255",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "1::example",
+   "list": [
+    "xn--p1ai*"
+   ],
+   "value": false
+  },
+  {
+   "host": "xn--p1ai._",
+   "list": [
+    "xn--p1ai._"
+   ],
+   "value": true
+  },
+  {
+   "host": ":",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "255*a",
+   "list": [
+    "255*a"
+   ],
+   "value": true
+  },
+  {
+   "host": "[",
+   "list": [
+    "B::]*"
+   ],
+   "value": false
+  },
+  {
+   "host": "_",
+   "list": [
+    "a"
+   ],
+   "value": false
+  },
+  {
+   "host": "[﻿﻿ a",
+   "list": [
+    "*._."
+   ],
+   "value": false
+  },
+  {
+   "host": " examplea",
+   "list": [
+    "comé"
+   ],
+   "value": false
+  },
+  {
+   "host": "::1 ",
+   "list": [
+    "*.example::"
+   ],
+   "value": false
+  },
+  {
+   "host": "é",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "255[",
+   "list": [
+    ".::"
+   ],
+   "value": false
+  },
+  {
+   "host": "aB0",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "10",
+   "list": [
+    "*.xn--p1ai"
+   ],
+   "value": false
+  },
+  {
+   "host": "-xn--p1ai :",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "]",
+   "list": [
+    "]"
+   ],
+   "value": true
+  },
+  {
+   "host": "::é",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": " ﻿_",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "example[ ]example",
+   "list": [
+    "example[ ]example"
+   ],
+   "value": true
+  },
+  {
+   "host": " ::com",
+   "list": [
+    "*.comcom-"
+   ],
+   "value": false
+  },
+  {
+   "host": "_::",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": ":xn--p1aié",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": ".a",
+   "list": [
+    "*.  "
+   ],
+   "value": true
+  },
+  {
+   "host": "B",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "ffff_10",
+   "list": [
+    "*.:﻿"
+   ],
+   "value": false
+  },
+  {
+   "host": " ﻿[B1",
+   "list": [
+    "ffff"
+   ],
+   "value": false
+  },
+  {
+   "host": "B",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "éffff",
+   "list": [
+    "éffff"
+   ],
+   "value": true
+  },
+  {
+   "host": "-*example",
+   "list": [
+    "example1-"
+   ],
+   "value": false
+  },
+  {
+   "host": "a]1﻿",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": ":ffff",
+   "list": [
+    ":ffff"
+   ],
+   "value": true
+  },
+  {
+   "host": "xn--p1ai",
+   "list": [
+    "*.:é1["
+   ],
+   "value": false
+  },
+  {
+   "host": ":10:",
+   "list": [
+    "::"
+   ],
+   "value": false
+  },
+  {
+   "host": "010example1",
+   "list": [
+    "010example1"
+   ],
+   "value": true
+  },
+  {
+   "host": "1 1:",
+   "list": [
+    "::"
+   ],
+   "value": false
+  },
+  {
+   "host": "a",
+   "list": [
+    "*.xn--p1ai."
+   ],
+   "value": false
+  },
+  {
+   "host": "com﻿",
+   "list": [
+    "com﻿"
+   ],
+   "value": true
+  },
+  {
+   "host": "com﻿*",
+   "list": [
+    "]25510"
+   ],
+   "value": false
+  },
+  {
+   "host": "1com10255",
+   "list": [
+    "﻿:B*1"
+   ],
+   "value": false
+  },
+  {
+   "host": "10é-",
+   "list": [
+    " xn--p1aicom:*"
+   ],
+   "value": false
+  },
+  {
+   "host": "example_ ",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "example_255",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "a255_*com",
+   "list": [
+    "-1"
+   ],
+   "value": false
+  },
+  {
+   "host": "a",
+   "list": [
+    "*.. 255[:"
+   ],
+   "value": false
+  },
+  {
+   "host": "ffff﻿éa",
+   "list": [
+    "1"
+   ],
+   "value": false
+  },
+  {
+   "host": "[[a ",
+   "list": [
+    " -exampleaxn--p1ai"
+   ],
+   "value": false
+  },
+  {
+   "host": "::aexampleffff0",
+   "list": [
+    "é*::aB"
+   ],
+   "value": false
+  },
+  {
+   "host": "é ffff_",
+   "list": [
+    "é ffff_"
+   ],
+   "value": true
+  },
+  {
+   "host": "0xn--p1ai",
+   "list": [
+    "*.0  "
+   ],
+   "value": false
+  },
+  {
+   "host": "1]﻿a",
+   "list": [
+    "1]﻿a"
+   ],
+   "value": true
+  },
+  {
+   "host": "255ffff-_[",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "00aexample",
+   "list": [
+    "*.*0*a1"
+   ],
+   "value": false
+  },
+  {
+   "host": "255ffff",
+   "list": [
+    "*.255com "
+   ],
+   "value": false
+  },
+  {
+   "host": "-*]",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "1 B10",
+   "list": [
+    "1 B10"
+   ],
+   "value": true
+  },
+  {
+   "host": "* -[",
+   "list": [
+    "* -["
+   ],
+   "value": true
+  },
+  {
+   "host": "a-",
+   "list": [
+    "*.0 ..1"
+   ],
+   "value": false
+  },
+  {
+   "host": "xn--p1ai",
+   "list": [
+    "1010255:"
+   ],
+   "value": false
+  },
+  {
+   "host": "::exampleé:",
+   "list": [
+    ".0**"
+   ],
+   "value": false
+  },
+  {
+   "host": " -a",
+   "list": [
+    " -a"
+   ],
+   "value": true
+  },
+  {
+   "host": " é",
+   "list": [
+    "*.é"
+   ],
+   "value": false
+  },
+  {
+   "host": "é﻿ ",
+   "list": [
+    "é﻿ "
+   ],
+   "value": true
+  },
+  {
+   "host": ":*",
+   "list": [
+    "*.[﻿:example"
+   ],
+   "value": false
+  },
+  {
+   "host": ".10",
+   "list": [
+    "*.écomcom"
+   ],
+   "value": false
+  },
+  {
+   "host": "255::",
+   "list": [
+    "255::"
+   ],
+   "value": true
+  },
+  {
+   "host": "0 com",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "255.::-B",
+   "list": [
+    "*. _ffff:["
+   ],
+   "value": false
+  },
+  {
+   "host": "_ xn--p1ai",
+   "list": [
+    "*.example]"
+   ],
+   "value": false
+  },
+  {
+   "host": "example255",
+   "list": [
+    "example255"
+   ],
+   "value": true
+  },
+  {
+   "host": "﻿[﻿com",
+   "list": [
+    "﻿[﻿com"
+   ],
+   "value": true
+  },
+  {
+   "host": " -1example-",
+   "list": [
+    "*. ffffffff"
+   ],
+   "value": false
+  },
+  {
+   "host": "::101",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "_a1",
+   "list": [
+    "."
+   ],
+   "value": false
+  },
+  {
+   "host": "][ xn--p1ai",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "]::com",
+   "list": [
+    "::a:"
+   ],
+   "value": false
+  },
+  {
+   "host": "1010[comexample",
+   "list": [
+    "1010[comexample"
+   ],
+   "value": true
+  },
+  {
+   "host": "_a ffff",
+   "list": [
+    "_a ffff"
+   ],
+   "value": true
+  },
+  {
+   "host": "0",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "255_",
+   "list": [
+    "*.a ]﻿_"
+   ],
+   "value": false
+  },
+  {
+   "host": "Bé.*example",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": ": example]ffff",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "com",
+   "list": [
+    "*.é0"
+   ],
+   "value": false
+  },
+  {
+   "host": "a.xn--p1ai::.",
+   "list": [
+    "1B1 ["
+   ],
+   "value": false
+  },
+  {
+   "host": "﻿xn--p1ai*",
+   "list": [
+    "1"
+   ],
+   "value": false
+  },
+  {
+   "host": "::",
+   "list": [
+    "::"
+   ],
+   "value": true
+  },
+  {
+   "host": "B-é10",
+   "list": [
+    "*.::[]"
+   ],
+   "value": false
+  },
+  {
+   "host": "example",
+   "list": [
+    "a:: "
+   ],
+   "value": false
+  },
+  {
+   "host": "example ]ffff",
+   "list": [
+    "*.1﻿example"
+   ],
+   "value": false
+  },
+  {
+   "host": "a[*0a",
+   "list": [
+    "a[*0a"
+   ],
+   "value": true
+  },
+  {
+   "host": "example﻿:",
+   "list": [
+    "0::﻿--"
+   ],
+   "value": false
+  },
+  {
+   "host": ":﻿]::",
+   "list": [
+    "é .xn--p1ai-"
+   ],
+   "value": false
+  },
+  {
+   "host": "écomexample",
+   "list": [
+    "*.10*xn--p1ai"
+   ],
+   "value": false
+  },
+  {
+   "host": "::﻿.*xn--p1ai",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "-",
+   "list": [
+    "[255 "
+   ],
+   "value": false
+  },
+  {
+   "host": "﻿:::",
+   "list": [
+    "﻿:::"
+   ],
+   "value": true
+  },
+  {
+   "host": "xn--p1ai",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "xn--p1ai",
+   "list": [
+    "﻿2550]255"
+   ],
+   "value": false
+  },
+  {
+   "host": "com[",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "10",
+   "list": [
+    "]255com"
+   ],
+   "value": false
+  },
+  {
+   "host": "é",
+   "list": [
+    "é"
+   ],
+   "value": true
+  },
+  {
+   "host": "Bexample ",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": ":ffff::2550",
+   "list": [
+    ":ffff::2550"
+   ],
+   "value": true
+  },
+  {
+   "host": "éexample:",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "﻿*_[10",
+   "list": [
+    "*.255::B["
+   ],
+   "value": false
+  },
+  {
+   "host": "xn--p1ai",
+   "list": [
+    "*.example*"
+   ],
+   "value": false
+  },
+  {
+   "host": ":",
+   "list": [
+    "é"
+   ],
+   "value": false
+  },
+  {
+   "host": "0",
+   "list": [
+    "255example"
+   ],
+   "value": false
+  },
+  {
+   "host": "aé",
+   "list": [
+    "aé"
+   ],
+   "value": true
+  },
+  {
+   "host": "1",
+   "list": [
+    "1"
+   ],
+   "value": true
+  },
+  {
+   "host": "xn--p1ai:",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "01",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "1B:",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "B1]example_",
+   "list": [
+    "B1]example_"
+   ],
+   "value": true
+  },
+  {
+   "host": "--example",
+   "list": [
+    "comaffff "
+   ],
+   "value": false
+  },
+  {
+   "host": "10",
+   "list": [
+    "*10B]"
+   ],
+   "value": false
+  },
+  {
+   "host": "exampleexample1",
+   "list": [
+    "exampleexample1"
+   ],
+   "value": true
+  },
+  {
+   "host": "0]",
+   "list": [
+    "0]"
+   ],
+   "value": true
+  },
+  {
+   "host": " ",
+   "list": [
+    " "
+   ],
+   "value": true
+  },
+  {
+   "host": "]-",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "é",
+   "list": [
+    "é"
+   ],
+   "value": true
+  },
+  {
+   "host": "0example11",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "affff",
+   "list": [
+    "*.100"
+   ],
+   "value": false
+  },
+  {
+   "host": "*",
+   "list": [
+    "255"
+   ],
+   "value": false
+  },
+  {
+   "host": " ",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": " ﻿",
+   "list": [
+    " ﻿"
+   ],
+   "value": true
+  },
+  {
+   "host": "::*255 ",
+   "list": [
+    "]]*example"
+   ],
+   "value": false
+  },
+  {
+   "host": "1",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "]﻿-::",
+   "list": [
+    "*.a 2550_"
+   ],
+   "value": false
+  },
+  {
+   "host": "_",
+   "list": [
+    "*.-é[::"
+   ],
+   "value": false
+  },
+  {
+   "host": "2550 255",
+   "list": [
+    "-comexampleffff*"
+   ],
+   "value": false
+  },
+  {
+   "host": "B-xn--p1ai1é",
+   "list": [
+    "B-xn--p1ai1é"
+   ],
+   "value": true
+  },
+  {
+   "host": ".é*a",
+   "list": [
+    ".é*a"
+   ],
+   "value": true
+  },
+  {
+   "host": "::0ffff",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "example ",
+   "list": [
+    "*. [1"
+   ],
+   "value": false
+  },
+  {
+   "host": "[acomffff::",
+   "list": [
+    "[acomffff::"
+   ],
+   "value": true
+  },
+  {
+   "host": ":ffff",
+   "list": [
+    ":ffff"
+   ],
+   "value": true
+  },
+  {
+   "host": " ﻿10 ",
+   "list": [
+    "*.*  ]."
+   ],
+   "value": false
+  },
+  {
+   "host": "10com::_example",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": ":a[255",
+   "list": [
+    ":a[255"
+   ],
+   "value": true
+  },
+  {
+   "host": "ffffffff ",
+   "list": [
+    "*.::: "
+   ],
+   "value": false
+  },
+  {
+   "host": "255[ffffexample_",
+   "list": [
+    "*._﻿::"
+   ],
+   "value": false
+  },
+  {
+   "host": "*ffff",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": ":  ",
+   "list": [
+    ":  "
+   ],
+   "value": true
+  },
+  {
+   "host": "B xn--p1ai",
+   "list": [
+    "*..ffffexamplexn--p1ai"
+   ],
+   "value": false
+  },
+  {
+   "host": "aexample",
+   "list": [
+    "aexample"
+   ],
+   "value": true
+  },
+  {
+   "host": "255ffff :",
+   "list": [
+    "*.::"
+   ],
+   "value": false
+  },
+  {
+   "host": "::axn--p1ai1",
+   "list": [
+    "::axn--p1ai1"
+   ],
+   "value": true
+  },
+  {
+   "host": "[",
+   "list": [
+    "*. 10*a "
+   ],
+   "value": false
+  },
+  {
+   "host": " ",
+   "list": [
+    " "
+   ],
+   "value": true
+  },
+  {
+   "host": "é",
+   "list": [
+    "é"
+   ],
+   "value": true
+  },
+  {
+   "host": "example*é]",
+   "list": [
+    "*.10-xn--p1aiffff"
+   ],
+   "value": false
+  },
+  {
+   "host": "0255é0",
+   "list": [
+    "*.255"
+   ],
+   "value": false
+  },
+  {
+   "host": "255_1com",
+   "list": [
+    "255_1com"
+   ],
+   "value": true
+  },
+  {
+   "host": "xn--p1ai[affff1",
+   "list": [
+    "xn--p1ai[affff1"
+   ],
+   "value": true
+  },
+  {
+   "host": "é [_",
+   "list": [
+    "*.﻿xn--p1ai"
+   ],
+   "value": false
+  },
+  {
+   "host": "::",
+   "list": [
+    "*.:éxn--p1ai"
+   ],
+   "value": false
+  },
+  {
+   "host": "255",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "﻿﻿1::",
+   "list": [
+    "*.10255]::"
+   ],
+   "value": false
+  },
+  {
+   "host": "example",
+   "list": [
+    " 255:255"
+   ],
+   "value": false
+  },
+  {
+   "host": "﻿.",
+   "list": [
+    " "
+   ],
+   "value": true
+  },
+  {
+   "host": "﻿_",
+   "list": [
+    "10é﻿-"
+   ],
+   "value": false
+  },
+  {
+   "host": "]",
+   "list": [
+    "*.﻿﻿é"
+   ],
+   "value": false
+  },
+  {
+   "host": "xn--p1ai1",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "example1::]B",
+   "list": [
+    "*.."
+   ],
+   "value": false
+  },
+  {
+   "host": "0 ",
+   "list": [
+    "*.255com"
+   ],
+   "value": false
+  },
+  {
+   "host": "-255*",
+   "list": [
+    "*.ffff10xn--p1ai-"
+   ],
+   "value": false
+  },
+  {
+   "host": "*_﻿xn--p1ai ",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "é1_1",
+   "list": [
+    "é1_1"
+   ],
+   "value": true
+  },
+  {
+   "host": "é*com*",
+   "list": [
+    "é*com*"
+   ],
+   "value": true
+  },
+  {
+   "host": "10-",
+   "list": [
+    "10-"
+   ],
+   "value": true
+  },
+  {
+   "host": "é﻿. .",
+   "list": [
+    "[﻿"
+   ],
+   "value": false
+  },
+  {
+   "host": "0﻿B",
+   "list": [
+    "*.."
+   ],
+   "value": false
+  },
+  {
+   "host": "éa_1-",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "0﻿ffff1",
+   "list": [
+    "1"
+   ],
+   "value": false
+  },
+  {
+   "host": "B*",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "a-*",
+   "list": [
+    "*. xn--p1ai ffff."
+   ],
+   "value": false
+  },
+  {
+   "host": "1examplea ",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "10[",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "::",
+   "list": [
+    "*.10]]"
+   ],
+   "value": false
+  },
+  {
+   "host": "com-ffff",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "-",
+   "list": [
+    "::"
+   ],
+   "value": false
+  },
+  {
+   "host": "xn--p1aixn--p1ai_",
+   "list": [
+    "*._[a0"
+   ],
+   "value": false
+  },
+  {
+   "host": "﻿",
+   "list": [
+    "*._]﻿﻿"
+   ],
+   "value": false
+  },
+  {
+   "host": " ",
+   "list": [
+    " "
+   ],
+   "value": true
+  },
+  {
+   "host": "B",
+   "list": [
+    "B"
+   ],
+   "value": true
+  },
+  {
+   "host": "example",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "10:écom",
+   "list": [
+    "10:écom"
+   ],
+   "value": true
+  },
+  {
+   "host": "*",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "xn--p1aia10_example",
+   "list": [
+    "::--"
+   ],
+   "value": false
+  },
+  {
+   "host": "example1255xn--p1ai",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "]:ffff*",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "com10.examplexn--p1ai",
+   "list": [
+    "com10.examplexn--p1ai"
+   ],
+   "value": true
+  },
+  {
+   "host": "example",
+   "list": [
+    "example"
+   ],
+   "value": true
+  },
+  {
+   "host": "::::example",
+   "list": [
+    "*.0_*"
+   ],
+   "value": false
+  },
+  {
+   "host": ". ffff",
+   "list": [
+    ". ffff"
+   ],
+   "value": true
+  },
+  {
+   "host": "*xn--p1ai255255[",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": " ",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "]",
+   "list": [
+    "com-exampleaexample"
+   ],
+   "value": false
+  },
+  {
+   "host": "]::",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "example255[",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "1_",
+   "list": [
+    "1_"
+   ],
+   "value": true
+  },
+  {
+   "host": "-",
+   "list": [
+    "*.10--"
+   ],
+   "value": false
+  },
+  {
+   "host": "xn--p1ai",
+   "list": [
+    "xn--p1ai"
+   ],
+   "value": true
+  },
+  {
+   "host": "0xn--p1aiexample",
+   "list": [
+    "0xn--p1aiexample"
+   ],
+   "value": true
+  },
+  {
+   "host": "B",
+   "list": [
+    "*.xn--p1aié"
+   ],
+   "value": false
+  },
+  {
+   "host": "10",
+   "list": [
+    "10"
+   ],
+   "value": true
+  },
+  {
+   "host": ".com*_a",
+   "list": [
+    "B:]:"
+   ],
+   "value": false
+  },
+  {
+   "host": "com",
+   "list": [
+    "*.::ffff.com"
+   ],
+   "value": false
+  },
+  {
+   "host": "[-coma",
+   "list": [
+    "B"
+   ],
+   "value": false
+  },
+  {
+   "host": "25510",
+   "list": [
+    "25510"
+   ],
+   "value": true
+  },
+  {
+   "host": "﻿",
+   "list": [
+    "*.é_[.com"
+   ],
+   "value": false
+  },
+  {
+   "host": " -",
+   "list": [
+    " -"
+   ],
+   "value": true
+  },
+  {
+   "host": "﻿0 ",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": " *ffff",
+   "list": [
+    "[[xn--p1ai"
+   ],
+   "value": false
+  },
+  {
+   "host": "[::",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "_xn--p1ai",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "* ﻿",
+   "list": [
+    ":]xn--p1ai"
+   ],
+   "value": false
+  },
+  {
+   "host": "[ ",
+   "list": [
+    "*. 255 10"
+   ],
+   "value": false
+  },
+  {
+   "host": "é::",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": ":]:: ",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "xn--p1ai",
+   "list": [
+    "*.0-aB*"
+   ],
+   "value": false
+  },
+  {
+   "host": "0 []xn--p1ai",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "é",
+   "list": [
+    "*. xn--p1ai1example"
+   ],
+   "value": false
+  },
+  {
+   "host": "﻿",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "xn--p1ai",
+   "list": [
+    "xn--p1ai"
+   ],
+   "value": true
+  },
+  {
+   "host": "[10xn--p1aiexampleexample",
+   "list": [
+    "[10xn--p1aiexampleexample"
+   ],
+   "value": true
+  },
+  {
+   "host": "* éB",
+   "list": [
+    "﻿"
+   ],
+   "value": false
+  },
+  {
+   "host": "255[::example",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "0::0example255",
+   "list": [
+    "*.[é"
+   ],
+   "value": false
+  },
+  {
+   "host": "_[0::",
+   "list": [
+    "Béxn--p1ai: "
+   ],
+   "value": false
+  },
+  {
+   "host": "xn--p1ai*_.*",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "0-.",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "[example]_",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "_﻿",
+   "list": [
+    "- *:10"
+   ],
+   "value": false
+  },
+  {
+   "host": "255*",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "a[",
+   "list": [
+    "a["
+   ],
+   "value": true
+  },
+  {
+   "host": "]0[",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "_[",
+   "list": [
+    "_["
+   ],
+   "value": true
+  },
+  {
+   "host": "]1﻿",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": " a255com",
+   "list": [
+    "1.255"
+   ],
+   "value": false
+  },
+  {
+   "host": "1::]",
+   "list": [
+    "B :: ::"
+   ],
+   "value": false
+  },
+  {
+   "host": "xn--p1aia*a_",
+   "list": [
+    "xn--p1ai"
+   ],
+   "value": false
+  },
+  {
+   "host": "]ffffffffB﻿",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "-_com",
+   "list": [
+    "*.._a100"
+   ],
+   "value": false
+  },
+  {
+   "host": "[﻿",
+   "list": [
+    "*.]"
+   ],
+   "value": false
+  },
+  {
+   "host": "xn--p1aiBa0",
+   "list": [
+    "xn--p1aiBa0"
+   ],
+   "value": true
+  },
+  {
+   "host": "_ .",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "]",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "]﻿.",
+   "list": [
+    "1 10"
+   ],
+   "value": false
+  },
+  {
+   "host": "example:[",
+   "list": [
+    "*..a"
+   ],
+   "value": false
+  },
+  {
+   "host": "example::::",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "]",
+   "list": [
+    "11examplea"
+   ],
+   "value": false
+  },
+  {
+   "host": "] 10 ffff",
+   "list": [
+    "*. 0[]."
+   ],
+   "value": false
+  },
+  {
+   "host": "  xn--p1ai]",
+   "list": [
+    "*.."
+   ],
+   "value": false
+  },
+  {
+   "host": "xn--p1ai examplea",
+   "list": [
+    "xn--p1ai a 0"
+   ],
+   "value": false
+  },
+  {
+   "host": "_::-",
+   "list": [
+    "::]"
+   ],
+   "value": false
+  },
+  {
+   "host": "*",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": " ]*",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "xn--p1aicom-xn--p1ai_",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "﻿",
+   "list": [
+    " [255_"
+   ],
+   "value": false
+  },
+  {
+   "host": "**ffff",
+   "list": [
+    "**ffff"
+   ],
+   "value": true
+  },
+  {
+   "host": "]*--",
+   "list": [
+    "*._."
+   ],
+   "value": false
+  },
+  {
+   "host": "1",
+   "list": [
+    "1"
+   ],
+   "value": true
+  },
+  {
+   "host": "_::",
+   "list": [
+    "*.*ffff*255"
+   ],
+   "value": false
+  },
+  {
+   "host": "255﻿a10",
+   "list": [
+    "xn--p1aixn--p1ai"
+   ],
+   "value": false
+  },
+  {
+   "host": ".",
+   "list": [
+    "-"
+   ],
+   "value": false
+  },
+  {
+   "host": "[*",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "255[a.",
+   "list": [
+    "ffff_"
+   ],
+   "value": false
+  },
+  {
+   "host": "-*com1example",
+   "list": [
+    "-*com1example"
+   ],
+   "value": true
+  },
+  {
+   "host": "1é _*",
+   "list": [
+    "xn--p1aia010255"
+   ],
+   "value": false
+  },
+  {
+   "host": "com",
+   "list": [
+    "com"
+   ],
+   "value": true
+  },
+  {
+   "host": "1",
+   "list": [
+    "*.::B::é"
+   ],
+   "value": false
+  },
+  {
+   "host": "﻿a[*",
+   "list": [
+    "*.ffffBxn--p1ai"
+   ],
+   "value": false
+  },
+  {
+   "host": "éa",
+   "list": [
+    " ffff:"
+   ],
+   "value": false
+  },
+  {
+   "host": "a﻿﻿",
+   "list": [
+    "10"
+   ],
+   "value": false
+  },
+  {
+   "host": "_exampleffff-",
+   "list": [
+    " "
+   ],
+   "value": false
+  },
+  {
+   "host": "1﻿:",
+   "list": [
+    "1﻿:"
+   ],
+   "value": true
+  },
+  {
+   "host": "a0::10::",
+   "list": [
+    "*.. "
+   ],
+   "value": false
+  },
+  {
+   "host": "::xn--p1ai]*",
+   "list": [
+    "1"
+   ],
+   "value": false
+  },
+  {
+   "host": "B-:*::",
+   "list": [
+    "][-"
+   ],
+   "value": false
+  },
+  {
+   "host": "B0.*::",
+   "list": [
+    "é["
+   ],
+   "value": false
+  },
+  {
+   "host": "*_",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "255",
+   "list": [
+    "255"
+   ],
+   "value": true
+  },
+  {
+   "host": " 255]0B",
+   "list": [
+    "*.B."
+   ],
+   "value": false
+  },
+  {
+   "host": "*",
+   "list": [
+    "comcom"
+   ],
+   "value": false
+  },
+  {
+   "host": "0[",
+   "list": [
+    "0["
+   ],
+   "value": true
+  },
+  {
+   "host": "::]-[",
+   "list": [
+    "::]-["
+   ],
+   "value": true
+  },
+  {
+   "host": "B",
+   "list": [
+    " .10"
+   ],
+   "value": false
+  },
+  {
+   "host": "﻿",
+   "list": [
+    "*.0"
+   ],
+   "value": false
+  },
+  {
+   "host": "a]éB ",
+   "list": [
+    "a]éB "
+   ],
+   "value": true
+  },
+  {
+   "host": "0 :xn--p1ai",
+   "list": [
+    "*. a"
+   ],
+   "value": false
+  },
+  {
+   "host": "]*",
+   "list": [
+    "*comxn--p1ai"
+   ],
+   "value": false
+  },
+  {
+   "host": "example",
+   "list": [
+    "*.axn--p1ai_*"
+   ],
+   "value": false
+  },
+  {
+   "host": "com-aé",
+   "list": [
+    "com-aé"
+   ],
+   "value": true
+  },
+  {
+   "host": "﻿::ffff 10",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "﻿éé",
+   "list": [
+    "﻿éé"
+   ],
+   "value": true
+  },
+  {
+   "host": "-_",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "B ",
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "host": "Bxn--p1ai",
+   "list": [
+    "::0."
+   ],
+   "value": false
+  },
+  {
+   "host": "com_com::",
+   "list": [
+    "a[::"
+   ],
+   "value": false
+  }
+ ],
+ "isPortAllowed": [
+  {
+   "port": 25565,
+   "list": null,
+   "value": true
+  },
+  {
+   "port": 25565,
+   "list": [
+    "*"
+   ],
+   "value": true
+  },
+  {
+   "port": 80,
+   "list": [
+    {
+     "min": 1,
+     "max": 79
+    }
+   ],
+   "value": false
+  },
+  {
+   "port": 80,
+   "list": [
+    {
+     "min": 80,
+     "max": 80
+    }
+   ],
+   "value": true
+  },
+  {
+   "port": 65535,
+   "list": [
+    {
+     "min": 1,
+     "max": 65535
+    }
+   ],
+   "value": true
+  }
+ ],
+ "normalizeHost": [
+  {
+   "host": "  Host.EXAMPLE. ",
+   "value": "host.example"
+  },
+  {
+   "host": "[::FFFF:10.0.0.1]",
+   "value": "::ffff:10.0.0.1"
+  },
+  {
+   "host": "example..",
+   "value": "example."
+  },
+  {
+   "host": ".",
+   "value": ""
+  },
+  {
+   "host": "",
+   "value": ""
+  },
+  {
+   "host": "[]",
+   "value": ""
+  },
+  {
+   "host": "﻿a ",
+   "value": "a"
+  },
+  {
+   "host": "ÄB",
+   "value": "äb"
+  },
+  {
+   "host": "[1.2.3.4]",
+   "value": "1.2.3.4"
+  },
+  {
+   "host": "255",
+   "value": "255"
+  },
+  {
+   "host": "1::example",
+   "value": "1::example"
+  },
+  {
+   "host": "xn--p1ai._",
+   "value": "xn--p1ai._"
+  },
+  {
+   "host": ":",
+   "value": ":"
+  },
+  {
+   "host": "255*a",
+   "value": "255*a"
+  },
+  {
+   "host": "[",
+   "value": "["
+  },
+  {
+   "host": "_",
+   "value": "_"
+  },
+  {
+   "host": "[﻿﻿ a",
+   "value": "[﻿﻿ a"
+  },
+  {
+   "host": " examplea",
+   "value": "examplea"
+  },
+  {
+   "host": "::1 ",
+   "value": "::1"
+  },
+  {
+   "host": "é",
+   "value": "é"
+  },
+  {
+   "host": "255[",
+   "value": "255["
+  },
+  {
+   "host": "aB0",
+   "value": "ab0"
+  },
+  {
+   "host": "10",
+   "value": "10"
+  },
+  {
+   "host": "-xn--p1ai :",
+   "value": "-xn--p1ai :"
+  },
+  {
+   "host": "]",
+   "value": "]"
+  },
+  {
+   "host": "::é",
+   "value": "::é"
+  },
+  {
+   "host": " ﻿_",
+   "value": "_"
+  },
+  {
+   "host": "example[ ]example",
+   "value": "example[ ]example"
+  },
+  {
+   "host": " ::com",
+   "value": "::com"
+  },
+  {
+   "host": "_::",
+   "value": "_::"
+  },
+  {
+   "host": ":xn--p1aié",
+   "value": ":xn--p1aié"
+  },
+  {
+   "host": ".a",
+   "value": ".a"
+  },
+  {
+   "host": "B",
+   "value": "b"
+  },
+  {
+   "host": "ffff_10",
+   "value": "ffff_10"
+  },
+  {
+   "host": " ﻿[B1",
+   "value": "[b1"
+  },
+  {
+   "host": "B",
+   "value": "b"
+  },
+  {
+   "host": "éffff",
+   "value": "éffff"
+  },
+  {
+   "host": "-*example",
+   "value": "-*example"
+  },
+  {
+   "host": "a]1﻿",
+   "value": "a]1"
+  },
+  {
+   "host": ":ffff",
+   "value": ":ffff"
+  },
+  {
+   "host": "xn--p1ai",
+   "value": "xn--p1ai"
+  },
+  {
+   "host": ":10:",
+   "value": ":10:"
+  },
+  {
+   "host": "010example1",
+   "value": "010example1"
+  },
+  {
+   "host": "1 1:",
+   "value": "1 1:"
+  },
+  {
+   "host": "a",
+   "value": "a"
+  },
+  {
+   "host": "com﻿",
+   "value": "com"
+  },
+  {
+   "host": "com﻿*",
+   "value": "com﻿*"
+  },
+  {
+   "host": "1com10255",
+   "value": "1com10255"
+  },
+  {
+   "host": "10é-",
+   "value": "10é-"
+  },
+  {
+   "host": "example_ ",
+   "value": "example_"
+  },
+  {
+   "host": "example_255",
+   "value": "example_255"
+  },
+  {
+   "host": "a255_*com",
+   "value": "a255_*com"
+  },
+  {
+   "host": "a",
+   "value": "a"
+  },
+  {
+   "host": "ffff﻿éa",
+   "value": "ffff﻿éa"
+  },
+  {
+   "host": "[[a ",
+   "value": "[[a"
+  },
+  {
+   "host": "::aexampleffff0",
+   "value": "::aexampleffff0"
+  },
+  {
+   "host": "é ffff_",
+   "value": "é ffff_"
+  },
+  {
+   "host": "0xn--p1ai",
+   "value": "0xn--p1ai"
+  },
+  {
+   "host": "1]﻿a",
+   "value": "1]﻿a"
+  },
+  {
+   "host": "255ffff-_[",
+   "value": "255ffff-_["
+  },
+  {
+   "host": "00aexample",
+   "value": "00aexample"
+  },
+  {
+   "host": "255ffff",
+   "value": "255ffff"
+  },
+  {
+   "host": "-*]",
+   "value": "-*]"
+  },
+  {
+   "host": "1 B10",
+   "value": "1 b10"
+  },
+  {
+   "host": "* -[",
+   "value": "* -["
+  },
+  {
+   "host": "a-",
+   "value": "a-"
+  },
+  {
+   "host": "xn--p1ai",
+   "value": "xn--p1ai"
+  },
+  {
+   "host": "::exampleé:",
+   "value": "::exampleé:"
+  },
+  {
+   "host": " -a",
+   "value": "-a"
+  },
+  {
+   "host": " é",
+   "value": "é"
+  },
+  {
+   "host": "é﻿ ",
+   "value": "é"
+  },
+  {
+   "host": ":*",
+   "value": ":*"
+  },
+  {
+   "host": ".10",
+   "value": ".10"
+  },
+  {
+   "host": "255::",
+   "value": "255::"
+  },
+  {
+   "host": "0 com",
+   "value": "0 com"
+  },
+  {
+   "host": "255.::-B",
+   "value": "255.::-b"
+  },
+  {
+   "host": "_ xn--p1ai",
+   "value": "_ xn--p1ai"
+  },
+  {
+   "host": "example255",
+   "value": "example255"
+  },
+  {
+   "host": "﻿[﻿com",
+   "value": "[﻿com"
+  },
+  {
+   "host": " -1example-",
+   "value": "-1example-"
+  },
+  {
+   "host": "::101",
+   "value": "::101"
+  },
+  {
+   "host": "_a1",
+   "value": "_a1"
+  },
+  {
+   "host": "][ xn--p1ai",
+   "value": "][ xn--p1ai"
+  },
+  {
+   "host": "]::com",
+   "value": "]::com"
+  },
+  {
+   "host": "1010[comexample",
+   "value": "1010[comexample"
+  },
+  {
+   "host": "_a ffff",
+   "value": "_a ffff"
+  },
+  {
+   "host": "0",
+   "value": "0"
+  },
+  {
+   "host": "255_",
+   "value": "255_"
+  },
+  {
+   "host": "Bé.*example",
+   "value": "bé.*example"
+  },
+  {
+   "host": ": example]ffff",
+   "value": ": example]ffff"
+  },
+  {
+   "host": "com",
+   "value": "com"
+  },
+  {
+   "host": "a.xn--p1ai::.",
+   "value": "a.xn--p1ai::"
+  },
+  {
+   "host": "﻿xn--p1ai*",
+   "value": "xn--p1ai*"
+  },
+  {
+   "host": "::",
+   "value": "::"
+  },
+  {
+   "host": "B-é10",
+   "value": "b-é10"
+  },
+  {
+   "host": "example",
+   "value": "example"
+  },
+  {
+   "host": "example ]ffff",
+   "value": "example ]ffff"
+  },
+  {
+   "host": "a[*0a",
+   "value": "a[*0a"
+  },
+  {
+   "host": "example﻿:",
+   "value": "example﻿:"
+  },
+  {
+   "host": ":﻿]::",
+   "value": ":﻿]::"
+  },
+  {
+   "host": "écomexample",
+   "value": "écomexample"
+  },
+  {
+   "host": "::﻿.*xn--p1ai",
+   "value": "::﻿.*xn--p1ai"
+  },
+  {
+   "host": "-",
+   "value": "-"
+  },
+  {
+   "host": "﻿:::",
+   "value": ":::"
+  },
+  {
+   "host": "xn--p1ai",
+   "value": "xn--p1ai"
+  },
+  {
+   "host": "xn--p1ai",
+   "value": "xn--p1ai"
+  },
+  {
+   "host": "com[",
+   "value": "com["
+  },
+  {
+   "host": "10",
+   "value": "10"
+  },
+  {
+   "host": "é",
+   "value": "é"
+  },
+  {
+   "host": "Bexample ",
+   "value": "bexample"
+  },
+  {
+   "host": ":ffff::2550",
+   "value": ":ffff::2550"
+  },
+  {
+   "host": "éexample:",
+   "value": "éexample:"
+  },
+  {
+   "host": "﻿*_[10",
+   "value": "*_[10"
+  },
+  {
+   "host": "xn--p1ai",
+   "value": "xn--p1ai"
+  },
+  {
+   "host": ":",
+   "value": ":"
+  },
+  {
+   "host": "0",
+   "value": "0"
+  },
+  {
+   "host": "aé",
+   "value": "aé"
+  },
+  {
+   "host": "1",
+   "value": "1"
+  },
+  {
+   "host": "xn--p1ai:",
+   "value": "xn--p1ai:"
+  },
+  {
+   "host": "01",
+   "value": "01"
+  },
+  {
+   "host": "1B:",
+   "value": "1b:"
+  },
+  {
+   "host": "B1]example_",
+   "value": "b1]example_"
+  },
+  {
+   "host": "--example",
+   "value": "--example"
+  },
+  {
+   "host": "10",
+   "value": "10"
+  },
+  {
+   "host": "exampleexample1",
+   "value": "exampleexample1"
+  },
+  {
+   "host": "0]",
+   "value": "0]"
+  },
+  {
+   "host": " ",
+   "value": ""
+  },
+  {
+   "host": "]-",
+   "value": "]-"
+  },
+  {
+   "host": "é",
+   "value": "é"
+  },
+  {
+   "host": "0example11",
+   "value": "0example11"
+  },
+  {
+   "host": "affff",
+   "value": "affff"
+  },
+  {
+   "host": "*",
+   "value": "*"
+  },
+  {
+   "host": " ",
+   "value": ""
+  },
+  {
+   "host": " ﻿",
+   "value": ""
+  },
+  {
+   "host": "::*255 ",
+   "value": "::*255"
+  },
+  {
+   "host": "1",
+   "value": "1"
+  },
+  {
+   "host": "]﻿-::",
+   "value": "]﻿-::"
+  },
+  {
+   "host": "_",
+   "value": "_"
+  },
+  {
+   "host": "2550 255",
+   "value": "2550 255"
+  },
+  {
+   "host": "B-xn--p1ai1é",
+   "value": "b-xn--p1ai1é"
+  },
+  {
+   "host": ".é*a",
+   "value": ".é*a"
+  },
+  {
+   "host": "::0ffff",
+   "value": "::0ffff"
+  },
+  {
+   "host": "example ",
+   "value": "example"
+  },
+  {
+   "host": "[acomffff::",
+   "value": "[acomffff::"
+  },
+  {
+   "host": ":ffff",
+   "value": ":ffff"
+  },
+  {
+   "host": " ﻿10 ",
+   "value": "10"
+  },
+  {
+   "host": "10com::_example",
+   "value": "10com::_example"
+  },
+  {
+   "host": ":a[255",
+   "value": ":a[255"
+  },
+  {
+   "host": "ffffffff ",
+   "value": "ffffffff"
+  },
+  {
+   "host": "255[ffffexample_",
+   "value": "255[ffffexample_"
+  },
+  {
+   "host": "*ffff",
+   "value": "*ffff"
+  },
+  {
+   "host": ":  ",
+   "value": ":"
+  },
+  {
+   "host": "B xn--p1ai",
+   "value": "b xn--p1ai"
+  },
+  {
+   "host": "aexample",
+   "value": "aexample"
+  },
+  {
+   "host": "255ffff :",
+   "value": "255ffff :"
+  },
+  {
+   "host": "::axn--p1ai1",
+   "value": "::axn--p1ai1"
+  },
+  {
+   "host": "[",
+   "value": "["
+  },
+  {
+   "host": " ",
+   "value": ""
+  },
+  {
+   "host": "é",
+   "value": "é"
+  },
+  {
+   "host": "example*é]",
+   "value": "example*é]"
+  },
+  {
+   "host": "0255é0",
+   "value": "0255é0"
+  },
+  {
+   "host": "255_1com",
+   "value": "255_1com"
+  },
+  {
+   "host": "xn--p1ai[affff1",
+   "value": "xn--p1ai[affff1"
+  },
+  {
+   "host": "é [_",
+   "value": "é [_"
+  },
+  {
+   "host": "::",
+   "value": "::"
+  },
+  {
+   "host": "255",
+   "value": "255"
+  },
+  {
+   "host": "﻿﻿1::",
+   "value": "1::"
+  },
+  {
+   "host": "example",
+   "value": "example"
+  },
+  {
+   "host": "﻿.",
+   "value": ""
+  },
+  {
+   "host": "﻿_",
+   "value": "_"
+  },
+  {
+   "host": "]",
+   "value": "]"
+  },
+  {
+   "host": "xn--p1ai1",
+   "value": "xn--p1ai1"
+  },
+  {
+   "host": "example1::]B",
+   "value": "example1::]b"
+  },
+  {
+   "host": "0 ",
+   "value": "0"
+  },
+  {
+   "host": "-255*",
+   "value": "-255*"
+  },
+  {
+   "host": "*_﻿xn--p1ai ",
+   "value": "*_﻿xn--p1ai"
+  },
+  {
+   "host": "é1_1",
+   "value": "é1_1"
+  },
+  {
+   "host": "é*com*",
+   "value": "é*com*"
+  },
+  {
+   "host": "10-",
+   "value": "10-"
+  },
+  {
+   "host": "é﻿. .",
+   "value": "é﻿. "
+  },
+  {
+   "host": "0﻿B",
+   "value": "0﻿b"
+  },
+  {
+   "host": "éa_1-",
+   "value": "éa_1-"
+  },
+  {
+   "host": "0﻿ffff1",
+   "value": "0﻿ffff1"
+  },
+  {
+   "host": "B*",
+   "value": "b*"
+  },
+  {
+   "host": "a-*",
+   "value": "a-*"
+  },
+  {
+   "host": "1examplea ",
+   "value": "1examplea"
+  },
+  {
+   "host": "10[",
+   "value": "10["
+  },
+  {
+   "host": "::",
+   "value": "::"
+  },
+  {
+   "host": "com-ffff",
+   "value": "com-ffff"
+  },
+  {
+   "host": "-",
+   "value": "-"
+  },
+  {
+   "host": "xn--p1aixn--p1ai_",
+   "value": "xn--p1aixn--p1ai_"
+  },
+  {
+   "host": "﻿",
+   "value": ""
+  },
+  {
+   "host": " ",
+   "value": ""
+  },
+  {
+   "host": "B",
+   "value": "b"
+  },
+  {
+   "host": "example",
+   "value": "example"
+  },
+  {
+   "host": "10:écom",
+   "value": "10:écom"
+  },
+  {
+   "host": "*",
+   "value": "*"
+  },
+  {
+   "host": "xn--p1aia10_example",
+   "value": "xn--p1aia10_example"
+  },
+  {
+   "host": "example1255xn--p1ai",
+   "value": "example1255xn--p1ai"
+  },
+  {
+   "host": "]:ffff*",
+   "value": "]:ffff*"
+  },
+  {
+   "host": "com10.examplexn--p1ai",
+   "value": "com10.examplexn--p1ai"
+  },
+  {
+   "host": "example",
+   "value": "example"
+  },
+  {
+   "host": "::::example",
+   "value": "::::example"
+  },
+  {
+   "host": ". ffff",
+   "value": ". ffff"
+  },
+  {
+   "host": "*xn--p1ai255255[",
+   "value": "*xn--p1ai255255["
+  },
+  {
+   "host": " ",
+   "value": ""
+  },
+  {
+   "host": "]",
+   "value": "]"
+  },
+  {
+   "host": "]::",
+   "value": "]::"
+  },
+  {
+   "host": "example255[",
+   "value": "example255["
+  },
+  {
+   "host": "1_",
+   "value": "1_"
+  },
+  {
+   "host": "-",
+   "value": "-"
+  },
+  {
+   "host": "xn--p1ai",
+   "value": "xn--p1ai"
+  },
+  {
+   "host": "0xn--p1aiexample",
+   "value": "0xn--p1aiexample"
+  },
+  {
+   "host": "B",
+   "value": "b"
+  },
+  {
+   "host": "10",
+   "value": "10"
+  },
+  {
+   "host": ".com*_a",
+   "value": ".com*_a"
+  },
+  {
+   "host": "com",
+   "value": "com"
+  },
+  {
+   "host": "[-coma",
+   "value": "[-coma"
+  },
+  {
+   "host": "25510",
+   "value": "25510"
+  },
+  {
+   "host": "﻿",
+   "value": ""
+  },
+  {
+   "host": " -",
+   "value": "-"
+  },
+  {
+   "host": "﻿0 ",
+   "value": "0"
+  },
+  {
+   "host": " *ffff",
+   "value": "*ffff"
+  },
+  {
+   "host": "[::",
+   "value": "[::"
+  },
+  {
+   "host": "_xn--p1ai",
+   "value": "_xn--p1ai"
+  },
+  {
+   "host": "* ﻿",
+   "value": "*"
+  },
+  {
+   "host": "[ ",
+   "value": "["
+  },
+  {
+   "host": "é::",
+   "value": "é::"
+  },
+  {
+   "host": ":]:: ",
+   "value": ":]::"
+  },
+  {
+   "host": "xn--p1ai",
+   "value": "xn--p1ai"
+  },
+  {
+   "host": "0 []xn--p1ai",
+   "value": "0 []xn--p1ai"
+  },
+  {
+   "host": "é",
+   "value": "é"
+  },
+  {
+   "host": "﻿",
+   "value": ""
+  },
+  {
+   "host": "xn--p1ai",
+   "value": "xn--p1ai"
+  },
+  {
+   "host": "[10xn--p1aiexampleexample",
+   "value": "[10xn--p1aiexampleexample"
+  },
+  {
+   "host": "* éB",
+   "value": "* éb"
+  },
+  {
+   "host": "255[::example",
+   "value": "255[::example"
+  },
+  {
+   "host": "0::0example255",
+   "value": "0::0example255"
+  },
+  {
+   "host": "_[0::",
+   "value": "_[0::"
+  },
+  {
+   "host": "xn--p1ai*_.*",
+   "value": "xn--p1ai*_.*"
+  },
+  {
+   "host": "0-.",
+   "value": "0-"
+  },
+  {
+   "host": "[example]_",
+   "value": "[example]_"
+  },
+  {
+   "host": "_﻿",
+   "value": "_"
+  },
+  {
+   "host": "255*",
+   "value": "255*"
+  },
+  {
+   "host": "a[",
+   "value": "a["
+  },
+  {
+   "host": "]0[",
+   "value": "]0["
+  },
+  {
+   "host": "_[",
+   "value": "_["
+  },
+  {
+   "host": "]1﻿",
+   "value": "]1"
+  },
+  {
+   "host": " a255com",
+   "value": "a255com"
+  },
+  {
+   "host": "1::]",
+   "value": "1::]"
+  },
+  {
+   "host": "xn--p1aia*a_",
+   "value": "xn--p1aia*a_"
+  },
+  {
+   "host": "]ffffffffB﻿",
+   "value": "]ffffffffb"
+  },
+  {
+   "host": "-_com",
+   "value": "-_com"
+  },
+  {
+   "host": "[﻿",
+   "value": "["
+  },
+  {
+   "host": "xn--p1aiBa0",
+   "value": "xn--p1aiba0"
+  },
+  {
+   "host": "_ .",
+   "value": "_ "
+  },
+  {
+   "host": "]",
+   "value": "]"
+  },
+  {
+   "host": "]﻿.",
+   "value": "]﻿"
+  },
+  {
+   "host": "example:[",
+   "value": "example:["
+  },
+  {
+   "host": "example::::",
+   "value": "example::::"
+  },
+  {
+   "host": "]",
+   "value": "]"
+  },
+  {
+   "host": "] 10 ffff",
+   "value": "] 10 ffff"
+  },
+  {
+   "host": "  xn--p1ai]",
+   "value": "xn--p1ai]"
+  },
+  {
+   "host": "xn--p1ai examplea",
+   "value": "xn--p1ai examplea"
+  },
+  {
+   "host": "_::-",
+   "value": "_::-"
+  },
+  {
+   "host": "*",
+   "value": "*"
+  },
+  {
+   "host": " ]*",
+   "value": "]*"
+  },
+  {
+   "host": "xn--p1aicom-xn--p1ai_",
+   "value": "xn--p1aicom-xn--p1ai_"
+  },
+  {
+   "host": "﻿",
+   "value": ""
+  },
+  {
+   "host": "**ffff",
+   "value": "**ffff"
+  },
+  {
+   "host": "]*--",
+   "value": "]*--"
+  },
+  {
+   "host": "1",
+   "value": "1"
+  },
+  {
+   "host": "_::",
+   "value": "_::"
+  },
+  {
+   "host": "255﻿a10",
+   "value": "255﻿a10"
+  },
+  {
+   "host": ".",
+   "value": ""
+  },
+  {
+   "host": "[*",
+   "value": "[*"
+  },
+  {
+   "host": "255[a.",
+   "value": "255[a"
+  },
+  {
+   "host": "-*com1example",
+   "value": "-*com1example"
+  },
+  {
+   "host": "1é _*",
+   "value": "1é _*"
+  },
+  {
+   "host": "com",
+   "value": "com"
+  },
+  {
+   "host": "1",
+   "value": "1"
+  },
+  {
+   "host": "﻿a[*",
+   "value": "a[*"
+  },
+  {
+   "host": "éa",
+   "value": "éa"
+  },
+  {
+   "host": "a﻿﻿",
+   "value": "a"
+  },
+  {
+   "host": "_exampleffff-",
+   "value": "_exampleffff-"
+  },
+  {
+   "host": "1﻿:",
+   "value": "1﻿:"
+  },
+  {
+   "host": "a0::10::",
+   "value": "a0::10::"
+  },
+  {
+   "host": "::xn--p1ai]*",
+   "value": "::xn--p1ai]*"
+  },
+  {
+   "host": "B-:*::",
+   "value": "b-:*::"
+  },
+  {
+   "host": "B0.*::",
+   "value": "b0.*::"
+  },
+  {
+   "host": "*_",
+   "value": "*_"
+  },
+  {
+   "host": "255",
+   "value": "255"
+  },
+  {
+   "host": " 255]0B",
+   "value": "255]0b"
+  },
+  {
+   "host": "*",
+   "value": "*"
+  },
+  {
+   "host": "0[",
+   "value": "0["
+  },
+  {
+   "host": "::]-[",
+   "value": "::]-["
+  },
+  {
+   "host": "B",
+   "value": "b"
+  },
+  {
+   "host": "﻿",
+   "value": ""
+  },
+  {
+   "host": "a]éB ",
+   "value": "a]éb"
+  },
+  {
+   "host": "0 :xn--p1ai",
+   "value": "0 :xn--p1ai"
+  },
+  {
+   "host": "]*",
+   "value": "]*"
+  },
+  {
+   "host": "example",
+   "value": "example"
+  },
+  {
+   "host": "com-aé",
+   "value": "com-aé"
+  },
+  {
+   "host": "﻿::ffff 10",
+   "value": "::ffff 10"
+  },
+  {
+   "host": "﻿éé",
+   "value": "éé"
+  },
+  {
+   "host": "-_",
+   "value": "-_"
+  },
+  {
+   "host": "B ",
+   "value": "b"
+  },
+  {
+   "host": "Bxn--p1ai",
+   "value": "bxn--p1ai"
+  },
+  {
+   "host": "com_com::",
+   "value": "com_com::"
+  }
+ ],
+ "isPrivateNetworkAddress": [
+  {
+   "host": "10.0.0.1",
+   "value": true
+  },
+  {
+   "host": "192.168.1.1",
+   "value": true
+  },
+  {
+   "host": "172.16.0.1",
+   "value": true
+  },
+  {
+   "host": "172.32.0.1",
+   "value": false
+  },
+  {
+   "host": "127.0.0.1",
+   "value": true
+  },
+  {
+   "host": "8.8.8.8",
+   "value": false
+  },
+  {
+   "host": "::1",
+   "value": true
+  },
+  {
+   "host": "::ffff:10.0.0.1",
+   "value": true
+  },
+  {
+   "host": "[::ffff:8.8.8.8]",
+   "value": false
+  },
+  {
+   "host": "fe80::1",
+   "value": true
+  },
+  {
+   "host": "fc00::1",
+   "value": true
+  },
+  {
+   "host": "fe80::1%lo0",
+   "value": true
+  },
+  {
+   "host": "100.64.0.1",
+   "value": true
+  },
+  {
+   "host": "169.254.169.254",
+   "value": true
+  },
+  {
+   "host": "0.0.0.0",
+   "value": true
+  },
+  {
+   "host": "224.0.0.1",
+   "value": true
+  },
+  {
+   "host": "255.255.255.255",
+   "value": true
+  },
+  {
+   "host": "2001:4860::8888",
+   "value": false
+  },
+  {
+   "host": "example.com",
+   "value": false
+  },
+  {
+   "host": "1.2.3",
+   "value": false
+  },
+  {
+   "host": "::",
+   "value": true
+  },
+  {
+   "host": "2001:db8::1",
+   "value": true
+  },
+  {
+   "host": "198.18.0.1",
+   "value": true
+  },
+  {
+   "host": "192.0.2.1",
+   "value": true
+  },
+  {
+   "host": "64:ff9b::1",
+   "value": false
+  },
+  {
+   "host": "13.118.148.212",
+   "value": false
+  },
+  {
+   "host": "20.70.225.246",
+   "value": false
+  },
+  {
+   "host": "xn--p1ai._",
+   "value": false
+  },
+  {
+   "host": "75.141.139.221",
+   "value": false
+  },
+  {
+   "host": "::ffff::7a3c",
+   "value": false
+  },
+  {
+   "host": "[",
+   "value": false
+  },
+  {
+   "host": "fc00::d29e",
+   "value": true
+  },
+  {
+   "host": "4.97.255.18",
+   "value": false
+  },
+  {
+   "host": " examplea",
+   "value": false
+  },
+  {
+   "host": "52.246.246.156",
+   "value": false
+  },
+  {
+   "host": "161.78.116.48",
+   "value": false
+  },
+  {
+   "host": "ff02::15ba",
+   "value": true
+  },
+  {
+   "host": "64:ff9b::5e1d",
+   "value": false
+  },
+  {
+   "host": "fc00::a28d",
+   "value": true
+  },
+  {
+   "host": "212.252.0.36",
+   "value": false
+  },
+  {
+   "host": "]",
+   "value": false
+  },
+  {
+   "host": "228.207.100.115",
+   "value": true
+  },
+  {
+   "host": "221.194.75.110",
+   "value": false
+  },
+  {
+   "host": "::ffff::7404",
+   "value": false
+  },
+  {
+   "host": "::ffff::21bc",
+   "value": false
+  },
+  {
+   "host": "24.218.214.231",
+   "value": false
+  },
+  {
+   "host": "::ffff::b849",
+   "value": false
+  },
+  {
+   "host": "ff02::b56c",
+   "value": true
+  },
+  {
+   "host": "B",
+   "value": false
+  },
+  {
+   "host": "ffff_10",
+   "value": false
+  },
+  {
+   "host": "3.66.198.137",
+   "value": false
+  },
+  {
+   "host": "B",
+   "value": false
+  },
+  {
+   "host": "2001::7c92",
+   "value": false
+  },
+  {
+   "host": "64:ff9b::c77e",
+   "value": false
+  },
+  {
+   "host": "a]1﻿",
+   "value": false
+  },
+  {
+   "host": ":ffff",
+   "value": false
+  },
+  {
+   "host": "xn--p1ai",
+   "value": false
+  },
+  {
+   "host": "166.252.173.148",
+   "value": false
+  },
+  {
+   "host": "010example1",
+   "value": false
+  },
+  {
+   "host": "1 1:",
+   "value": false
+  },
+  {
+   "host": "64:ff9b::ecde",
+   "value": false
+  },
+  {
+   "host": "ff02::f3ef",
+   "value": true
+  },
+  {
+   "host": "18.2.244.192",
+   "value": false
+  },
+  {
+   "host": "167.176.6.115",
+   "value": false
+  },
+  {
+   "host": "10é-",
+   "value": false
+  },
+  {
+   "host": "99.192.232.157",
+   "value": false
+  },
+  {
+   "host": "example_255",
+   "value": false
+  },
+  {
+   "host": "38.137.142.193",
+   "value": false
+  },
+  {
+   "host": "36.177.36.208",
+   "value": false
+  },
+  {
+   "host": "ffff﻿éa",
+   "value": false
+  },
+  {
+   "host": "19.22.166.134",
+   "value": false
+  },
+  {
+   "host": "::aexampleffff0",
+   "value": false
+  },
+  {
+   "host": "99.102.238.139",
+   "value": false
+  },
+  {
+   "host": "64:ff9b::69a4",
+   "value": false
+  },
+  {
+   "host": "163.188.235.13",
+   "value": false
+  },
+  {
+   "host": "255ffff-_[",
+   "value": false
+  },
+  {
+   "host": "114.235.111.204",
+   "value": false
+  },
+  {
+   "host": "fc00::1a0c",
+   "value": true
+  },
+  {
+   "host": "-*]",
+   "value": false
+  },
+  {
+   "host": "ff02::90c6",
+   "value": true
+  },
+  {
+   "host": "* -[",
+   "value": false
+  },
+  {
+   "host": "::ffff::8d43",
+   "value": false
+  },
+  {
+   "host": "xn--p1ai",
+   "value": false
+  },
+  {
+   "host": "64:ff9b::8d9f",
+   "value": false
+  },
+  {
+   "host": "97.153.149.226",
+   "value": false
+  },
+  {
+   "host": "203.6.145.154",
+   "value": false
+  },
+  {
+   "host": "é﻿ ",
+   "value": false
+  },
+  {
+   "host": ":*",
+   "value": false
+  },
+  {
+   "host": ".10",
+   "value": false
+  },
+  {
+   "host": "ff02::5db7",
+   "value": true
+  },
+  {
+   "host": "ff02::8cd2",
+   "value": true
+  },
+  {
+   "host": "255.::-B",
+   "value": false
+  },
+  {
+   "host": "::ffff::d595",
+   "value": false
+  },
+  {
+   "host": "32.39.97.8",
+   "value": false
+  },
+  {
+   "host": "﻿[﻿com",
+   "value": false
+  },
+  {
+   "host": "fe80::4f58",
+   "value": true
+  },
+  {
+   "host": "73.28.115.6",
+   "value": false
+  },
+  {
+   "host": "164.203.214.24",
+   "value": false
+  },
+  {
+   "host": "][ xn--p1ai",
+   "value": false
+  },
+  {
+   "host": "]::com",
+   "value": false
+  },
+  {
+   "host": "2001::7b99",
+   "value": false
+  },
+  {
+   "host": "2001::faaa",
+   "value": false
+  },
+  {
+   "host": "0",
+   "value": false
+  },
+  {
+   "host": "6.29.19.125",
+   "value": false
+  },
+  {
+   "host": "fe80::89f",
+   "value": true
+  },
+  {
+   "host": ": example]ffff",
+   "value": false
+  },
+  {
+   "host": "113.8.149.229",
+   "value": false
+  },
+  {
+   "host": "4.47.150.121",
+   "value": false
+  },
+  {
+   "host": "::ffff::86fa",
+   "value": false
+  },
+  {
+   "host": "141.125.212.202",
+   "value": false
+  },
+  {
+   "host": "64:ff9b::7a04",
+   "value": false
+  },
+  {
+   "host": "185.112.244.141",
+   "value": false
+  },
+  {
+   "host": "example ]ffff",
+   "value": false
+  },
+  {
+   "host": "92.162.160.88",
+   "value": false
+  },
+  {
+   "host": "example﻿:",
+   "value": false
+  },
+  {
+   "host": "2001::218",
+   "value": false
+  },
+  {
+   "host": "fc00::7989",
+   "value": true
+  },
+  {
+   "host": "::﻿.*xn--p1ai",
+   "value": false
+  },
+  {
+   "host": "-",
+   "value": false
+  },
+  {
+   "host": "2001::9b86",
+   "value": false
+  },
+  {
+   "host": "fe80::13d8",
+   "value": true
+  },
+  {
+   "host": "28.255.214.224",
+   "value": false
+  },
+  {
+   "host": "2001::4db9",
+   "value": false
+  },
+  {
+   "host": "10",
+   "value": false
+  },
+  {
+   "host": "64:ff9b::c0a3",
+   "value": false
+  },
+  {
+   "host": "36.172.101.34",
+   "value": false
+  },
+  {
+   "host": ":ffff::2550",
+   "value": false
+  },
+  {
+   "host": "43.226.251.235",
+   "value": false
+  },
+  {
+   "host": "15.46.40.31",
+   "value": false
+  },
+  {
+   "host": "200.84.92.67",
+   "value": false
+  },
+  {
+   "host": ":",
+   "value": false
+  },
+  {
+   "host": "::ffff::4ebb",
+   "value": false
+  },
+  {
+   "host": "fc00::a499",
+   "value": true
+  },
+  {
+   "host": "1",
+   "value": false
+  },
+  {
+   "host": "xn--p1ai:",
+   "value": false
+  },
+  {
+   "host": "2001::7381",
+   "value": false
+  },
+  {
+   "host": "ff02::1cd2",
+   "value": true
+  },
+  {
+   "host": "B1]example_",
+   "value": false
+  },
+  {
+   "host": "217.106.192.133",
+   "value": false
+  },
+  {
+   "host": "88.247.215.152",
+   "value": false
+  },
+  {
+   "host": "115.1.232.230",
+   "value": false
+  },
+  {
+   "host": "0]",
+   "value": false
+  },
+  {
+   "host": " ",
+   "value": false
+  },
+  {
+   "host": "ff02::564d",
+   "value": true
+  },
+  {
+   "host": "é",
+   "value": false
+  },
+  {
+   "host": "30.138.153.79",
+   "value": false
+  },
+  {
+   "host": "affff",
+   "value": false
+  },
+  {
+   "host": "ff02::6dfe",
+   "value": true
+  },
+  {
+   "host": "183.81.19.7",
+   "value": false
+  },
+  {
+   "host": "ff02::da9a",
+   "value": true
+  },
+  {
+   "host": "255.225.67.15",
+   "value": true
+  },
+  {
+   "host": "1",
+   "value": false
+  },
+  {
+   "host": "64:ff9b::d87b",
+   "value": false
+  },
+  {
+   "host": "64:ff9b::3535",
+   "value": false
+  },
+  {
+   "host": "2550 255",
+   "value": false
+  },
+  {
+   "host": "B-xn--p1ai1é",
+   "value": false
+  },
+  {
+   "host": "92.156.175.116",
+   "value": false
+  },
+  {
+   "host": "ff02::926b",
+   "value": true
+  },
+  {
+   "host": "2001::c6ef",
+   "value": false
+  },
+  {
+   "host": "[acomffff::",
+   "value": false
+  },
+  {
+   "host": "64:ff9b::6f41",
+   "value": false
+  },
+  {
+   "host": "2001::714d",
+   "value": false
+  },
+  {
+   "host": "194.155.94.179",
+   "value": false
+  },
+  {
+   "host": ":a[255",
+   "value": false
+  },
+  {
+   "host": "ff02::fbb4",
+   "value": true
+  },
+  {
+   "host": "fc00::a9d3",
+   "value": true
+  },
+  {
+   "host": "58.49.12.64",
+   "value": false
+  },
+  {
+   "host": ":  ",
+   "value": false
+  },
+  {
+   "host": "178.133.44.84",
+   "value": false
+  },
+  {
+   "host": "173.141.52.166",
+   "value": false
+  },
+  {
+   "host": "64:ff9b::bc32",
+   "value": false
+  },
+  {
+   "host": "fe80::8915",
+   "value": true
+  },
+  {
+   "host": "228.138.231.72",
+   "value": true
+  },
+  {
+   "host": "2001::a545",
+   "value": false
+  },
+  {
+   "host": "134.136.198.68",
+   "value": false
+  },
+  {
+   "host": "197.245.3.255",
+   "value": false
+  },
+  {
+   "host": "35.174.179.212",
+   "value": false
+  },
+  {
+   "host": "235.148.95.30",
+   "value": true
+  },
+  {
+   "host": "64:ff9b::4e98",
+   "value": false
+  },
+  {
+   "host": "::ffff::8628",
+   "value": false
+  },
+  {
+   "host": "234.35.180.78",
+   "value": true
+  },
+  {
+   "host": "fe80::4ddb",
+   "value": true
+  },
+  {
+   "host": "4.215.23.82",
+   "value": false
+  },
+  {
+   "host": "104.61.215.115",
+   "value": false
+  },
+  {
+   "host": "244.148.49.214",
+   "value": true
+  },
+  {
+   "host": "::ffff::3f5b",
+   "value": false
+  },
+  {
+   "host": "fe80::24f7",
+   "value": true
+  },
+  {
+   "host": "2001::6d03",
+   "value": false
+  },
+  {
+   "host": "97.234.133.13",
+   "value": false
+  },
+  {
+   "host": "ff02::3699",
+   "value": true
+  },
+  {
+   "host": "-255*",
+   "value": false
+  },
+  {
+   "host": "*_﻿xn--p1ai ",
+   "value": false
+  },
+  {
+   "host": "é1_1",
+   "value": false
+  },
+  {
+   "host": "252.12.163.38",
+   "value": true
+  },
+  {
+   "host": "192.151.39.154",
+   "value": false
+  },
+  {
+   "host": "ff02::783a",
+   "value": true
+  },
+  {
+   "host": "fc00::a08a",
+   "value": true
+  },
+  {
+   "host": "éa_1-",
+   "value": false
+  },
+  {
+   "host": "0﻿ffff1",
+   "value": false
+  },
+  {
+   "host": "ff02::720d",
+   "value": true
+  },
+  {
+   "host": "217.238.112.76",
+   "value": false
+  },
+  {
+   "host": "fe80::ebc7",
+   "value": true
+  },
+  {
+   "host": "ff02::6a81",
+   "value": true
+  },
+  {
+   "host": "ff02::60d",
+   "value": true
+  },
+  {
+   "host": "145.21.250.214",
+   "value": false
+  },
+  {
+   "host": "-",
+   "value": false
+  },
+  {
+   "host": "ff02::fdf3",
+   "value": true
+  },
+  {
+   "host": "229.42.36.55",
+   "value": true
+  },
+  {
+   "host": "fe80::3c49",
+   "value": true
+  },
+  {
+   "host": "2001::3d4e",
+   "value": false
+  },
+  {
+   "host": "example",
+   "value": false
+  },
+  {
+   "host": "10:écom",
+   "value": false
+  },
+  {
+   "host": "*",
+   "value": false
+  },
+  {
+   "host": "xn--p1aia10_example",
+   "value": false
+  },
+  {
+   "host": "ff02::aef9",
+   "value": true
+  },
+  {
+   "host": "45.231.149.47",
+   "value": false
+  },
+  {
+   "host": "217.74.89.253",
+   "value": false
+  },
+  {
+   "host": "13.237.196.42",
+   "value": false
+  },
+  {
+   "host": "fc00::71b1",
+   "value": true
+  },
+  {
+   "host": "133.23.235.190",
+   "value": false
+  },
+  {
+   "host": "fc00::be51",
+   "value": true
+  },
+  {
+   "host": " ",
+   "value": false
+  },
+  {
+   "host": "::ffff::19b7",
+   "value": false
+  },
+  {
+   "host": "252.56.251.218",
+   "value": true
+  },
+  {
+   "host": "::ffff::de87",
+   "value": false
+  },
+  {
+   "host": "::ffff::ff5a",
+   "value": false
+  },
+  {
+   "host": "ff02::6c17",
+   "value": true
+  },
+  {
+   "host": "53.244.144.197",
+   "value": false
+  },
+  {
+   "host": "::ffff::8046",
+   "value": false
+  },
+  {
+   "host": "64:ff9b::d315",
+   "value": false
+  },
+  {
+   "host": "::ffff::ca5a",
+   "value": false
+  },
+  {
+   "host": "136.47.246.234",
+   "value": false
+  },
+  {
+   "host": "com",
+   "value": false
+  },
+  {
+   "host": "[-coma",
+   "value": false
+  },
+  {
+   "host": "25510",
+   "value": false
+  },
+  {
+   "host": "2001::b1fe",
+   "value": false
+  },
+  {
+   "host": " -",
+   "value": false
+  },
+  {
+   "host": "64:ff9b::e2c6",
+   "value": false
+  },
+  {
+   "host": "180.119.137.193",
+   "value": false
+  },
+  {
+   "host": "59.255.247.142",
+   "value": false
+  },
+  {
+   "host": "ff02::4995",
+   "value": true
+  },
+  {
+   "host": "190.152.220.235",
+   "value": false
+  },
+  {
+   "host": "fe80::7023",
+   "value": true
+  },
+  {
+   "host": "68.95.41.234",
+   "value": false
+  },
+  {
+   "host": ":]:: ",
+   "value": false
+  },
+  {
+   "host": "194.237.56.211",
+   "value": false
+  },
+  {
+   "host": "0 []xn--p1ai",
+   "value": false
+  },
+  {
+   "host": "220.102.251.111",
+   "value": false
+  },
+  {
+   "host": "::ffff::37f8",
+   "value": false
+  },
+  {
+   "host": "ff02::fdcc",
+   "value": true
+  },
+  {
+   "host": "64:ff9b::234d",
+   "value": false
+  },
+  {
+   "host": "64:ff9b::a52b",
+   "value": false
+  },
+  {
+   "host": "255[::example",
+   "value": false
+  },
+  {
+   "host": "0::0example255",
+   "value": false
+  },
+  {
+   "host": "_[0::",
+   "value": false
+  },
+  {
+   "host": "xn--p1ai*_.*",
+   "value": false
+  },
+  {
+   "host": "0-.",
+   "value": false
+  },
+  {
+   "host": "::ffff::4693",
+   "value": false
+  },
+  {
+   "host": "_﻿",
+   "value": false
+  },
+  {
+   "host": "255*",
+   "value": false
+  },
+  {
+   "host": "::ffff::3b2a",
+   "value": false
+  },
+  {
+   "host": "fe80::73f8",
+   "value": true
+  },
+  {
+   "host": "144.168.30.83",
+   "value": false
+  },
+  {
+   "host": "fc00::278e",
+   "value": true
+  },
+  {
+   "host": "64:ff9b::5b16",
+   "value": false
+  },
+  {
+   "host": "ff02::e669",
+   "value": true
+  },
+  {
+   "host": "115.50.156.159",
+   "value": false
+  },
+  {
+   "host": "]ffffffffB﻿",
+   "value": false
+  },
+  {
+   "host": "190.67.166.111",
+   "value": false
+  },
+  {
+   "host": "::ffff::4140",
+   "value": false
+  },
+  {
+   "host": "xn--p1aiBa0",
+   "value": false
+  },
+  {
+   "host": "122.22.91.212",
+   "value": false
+  },
+  {
+   "host": "36.101.217.246",
+   "value": false
+  },
+  {
+   "host": "]﻿.",
+   "value": false
+  },
+  {
+   "host": "120.12.47.206",
+   "value": false
+  },
+  {
+   "host": "98.182.21.92",
+   "value": false
+  },
+  {
+   "host": "ff02::5db3",
+   "value": true
+  },
+  {
+   "host": "] 10 ffff",
+   "value": false
+  },
+  {
+   "host": "64:ff9b::f893",
+   "value": false
+  },
+  {
+   "host": "74.91.55.113",
+   "value": false
+  },
+  {
+   "host": "64:ff9b::b0e9",
+   "value": false
+  },
+  {
+   "host": "*",
+   "value": false
+  },
+  {
+   "host": "92.109.79.203",
+   "value": false
+  },
+  {
+   "host": "xn--p1aicom-xn--p1ai_",
+   "value": false
+  },
+  {
+   "host": "245.11.26.105",
+   "value": true
+  },
+  {
+   "host": "155.21.179.115",
+   "value": false
+  },
+  {
+   "host": "235.250.72.245",
+   "value": true
+  },
+  {
+   "host": "1",
+   "value": false
+  },
+  {
+   "host": "fc00::2b5c",
+   "value": true
+  },
+  {
+   "host": "136.197.180.194",
+   "value": false
+  },
+  {
+   "host": ".",
+   "value": false
+  },
+  {
+   "host": "[*",
+   "value": false
+  },
+  {
+   "host": "255[a.",
+   "value": false
+  },
+  {
+   "host": "ff02::3782",
+   "value": true
+  },
+  {
+   "host": "137.194.59.171",
+   "value": false
+  },
+  {
+   "host": "239.89.85.222",
+   "value": true
+  },
+  {
+   "host": "75.206.178.116",
+   "value": false
+  },
+  {
+   "host": "fc00::9390",
+   "value": true
+  },
+  {
+   "host": "éa",
+   "value": false
+  },
+  {
+   "host": "248.43.67.155",
+   "value": true
+  },
+  {
+   "host": "::ffff::d14a",
+   "value": false
+  },
+  {
+   "host": "1﻿:",
+   "value": false
+  },
+  {
+   "host": "87.47.139.193",
+   "value": false
+  },
+  {
+   "host": "::xn--p1ai]*",
+   "value": false
+  },
+  {
+   "host": "8.102.232.75",
+   "value": false
+  },
+  {
+   "host": "B0.*::",
+   "value": false
+  },
+  {
+   "host": "64:ff9b::5dcc",
+   "value": false
+  },
+  {
+   "host": "2001::aa70",
+   "value": false
+  },
+  {
+   "host": "fc00::c49",
+   "value": true
+  },
+  {
+   "host": "2001::40fe",
+   "value": false
+  },
+  {
+   "host": "138.232.141.75",
+   "value": false
+  },
+  {
+   "host": "2001::d0bb",
+   "value": false
+  },
+  {
+   "host": "54.89.166.208",
+   "value": false
+  },
+  {
+   "host": "224.215.20.164",
+   "value": true
+  },
+  {
+   "host": "fe80::6c2f",
+   "value": true
+  },
+  {
+   "host": "123.133.57.58",
+   "value": false
+  },
+  {
+   "host": "48.93.223.13",
+   "value": false
+  },
+  {
+   "host": "fc00::c083",
+   "value": true
+  },
+  {
+   "host": "fc00::1330",
+   "value": true
+  },
+  {
+   "host": "56.190.238.131",
+   "value": false
+  },
+  {
+   "host": "fe80::31d3",
+   "value": true
+  },
+  {
+   "host": "::ffff::2c4",
+   "value": false
+  },
+  {
+   "host": "103.160.18.143",
+   "value": false
+  },
+  {
+   "host": "74.221.246.148",
+   "value": false
+  },
+  {
+   "host": "ff02::df2d",
+   "value": true
+  }
+ ],
+ "parseConnectRequest": [
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"mc.example.com\",\"port\":25565}",
+   "value": {
+    "type": "connect",
+    "host": "mc.example.com",
+    "port": 25565
+   }
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"MC.Example.com.\",\"port\":25565,\"token\":\"t\"}",
+   "value": {
+    "type": "connect",
+    "host": "mc.example.com",
+    "port": 25565,
+    "token": "t"
+   }
+  },
+  {
+   "text": "[]",
+   "error": "TypeError: Control message must be an object"
+  },
+  {
+   "text": "null",
+   "error": "TypeError: Control message must be an object"
+  },
+  {
+   "text": "\"x\"",
+   "error": "TypeError: Control message must be an object"
+  },
+  {
+   "text": "{\"type\":\"flow\"}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":5,\"port\":1}",
+   "error": "TypeError: Connect host must be a string of at most 255 chars"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"port\":1}",
+   "error": "TypeError: Connect host must be a string of at most 255 chars"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"a\",\"port\":0}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"a\",\"port\":1.5}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"a\",\"port\":\"1\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"a\",\"port\":65536}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"a\",\"port\":1,\"token\":5}",
+   "error": "TypeError: Connect token must be a string"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"\",\"port\":1}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"bad_host!\",\"port\":1}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"[::1]\",\"port\":1}",
+   "value": {
+    "type": "connect",
+    "host": "::1",
+    "port": 1
+   }
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"::1\",\"port\":1}",
+   "value": {
+    "type": "connect",
+    "host": "::1",
+    "port": 1
+   }
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"mc.example.com:25565\",\"port\":25565}",
+   "value": {
+    "type": "connect",
+    "host": "mc.example.com",
+    "port": 25565
+   }
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"client-0123456789abcdef0123456789abcdef.gaius-local\",\"port\":25565}",
+   "value": {
+    "type": "connect",
+    "host": "client-0123456789abcdef0123456789abcdef.gaius-local",
+    "port": 25565
+   }
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"a.example\",\"port\":1,\"skinDescriptor\":{\"uuid\":\"x\",\"username\":\"y\",\"value\":\"z\",\"signature\":\"\"}}",
+   "error": "TypeError: Skin descriptor is invalid or exceeds its size limit"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"a.example\",\"port\":1,\"relaySkinDescriptor\":{\"any\":1}}",
+   "value": {
+    "type": "connect",
+    "host": "a.example",
+    "port": 1,
+    "relaySkinDescriptor": {
+     "any": 1
+    }
+   }
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"a.example\",\"port\":1e3}",
+   "value": {
+    "type": "connect",
+    "host": "a.example",
+    "port": 1000
+   }
+  },
+  {
+   "text": "not json",
+   "error": "SyntaxError"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"-a.example\",\"port\":1}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"a-.example\",\"port\":1}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"1.2.3.4\",\"port\":1}",
+   "value": {
+    "type": "connect",
+    "host": "1.2.3.4",
+    "port": 1
+   }
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"xn--bcher-kva.example\",\"port\":1}",
+   "value": {
+    "type": "connect",
+    "host": "xn--bcher-kva.example",
+    "port": 1
+   }
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"255\",\"port\":1.5}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"1::example\",\"port\":18512}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"xn--p1ai._\",\"port\":0,\"token\":5}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\":\",\"port\":1.5}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"255*a\",\"port\":1}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"[\",\"port\":65535}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"_\",\"port\":\"25565\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"[﻿﻿ a\",\"port\":-1}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\" examplea\",\"port\":0}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"::1 \",\"port\":65535}",
+   "value": {
+    "type": "connect",
+    "host": "::1",
+    "port": 65535
+   }
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"é\",\"port\":-1,\"token\":5}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"255[\",\"port\":61603,\"token\":null}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"aB0\",\"port\":0}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"10\",\"port\":\"25565\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"-xn--p1ai :\",\"port\":1,\"token\":\"t\"}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"]\",\"port\":-1,\"token\":5}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"::é\",\"port\":-1}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\" ﻿_\",\"port\":65535}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"example[ ]example\",\"port\":0}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\" ::com\",\"port\":1.5}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"_::\",\"port\":25565}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\":xn--p1aié\",\"port\":65743,\"token\":5}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\".a\",\"port\":\"25565\",\"token\":\"t\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"B\",\"port\":52498}",
+   "value": {
+    "type": "connect",
+    "host": "b",
+    "port": 52498
+   }
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"ffff_10\",\"port\":0,\"token\":\"t\"}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\" ﻿[B1\",\"port\":1}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"B\",\"port\":\"25565\"}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"éffff\",\"port\":17522}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"-*example\",\"port\":0,\"token\":\"t\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"a]1﻿\",\"port\":44652}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\":ffff\",\"port\":\"25565\"}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"xn--p1ai\",\"port\":25565}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\":10:\",\"port\":0}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"010example1\",\"port\":1.5}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"1 1:\",\"port\":\"25565\"}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"a\",\"port\":\"25565\",\"token\":\"t\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"com﻿\",\"port\":1.5}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"com﻿*\",\"port\":25565,\"token\":5}",
+   "error": "TypeError: Connect token must be a string"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"1com10255\",\"port\":10401}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"10é-\",\"port\":49124,\"token\":\"t\"}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"example_ \",\"port\":1}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"example_255\",\"port\":1}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"a255_*com\",\"port\":1.5}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"a\",\"port\":1}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"ffff﻿éa\",\"port\":25565,\"token\":\"t\"}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"[[a \",\"port\":65535}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"::aexampleffff0\",\"port\":0}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"é ffff_\",\"port\":-1}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"0xn--p1ai\",\"port\":1.5}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"1]﻿a\",\"port\":-1,\"token\":null}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"255ffff-_[\",\"port\":0,\"token\":\"t\"}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"00aexample\",\"port\":9685}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"255ffff\",\"port\":25565}",
+   "value": {
+    "type": "connect",
+    "host": "255ffff",
+    "port": 25565
+   }
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"-*]\",\"port\":65535}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"1 B10\",\"port\":65535}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"* -[\",\"port\":66353}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"a-\",\"port\":65535,\"token\":5}",
+   "error": "TypeError: Connect token must be a string"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"xn--p1ai\",\"port\":6574}",
+   "value": {
+    "type": "connect",
+    "host": "xn--p1ai",
+    "port": 6574
+   }
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"::exampleé:\",\"port\":1}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\" -a\",\"port\":25565}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\" é\",\"port\":65535,\"token\":\"t\"}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"é﻿ \",\"port\":65535,\"token\":null}",
+   "error": "TypeError: Connect token must be a string"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\":*\",\"port\":0}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\".10\",\"port\":\"25565\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"255::\",\"port\":\"25565\",\"token\":\"t\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"0 com\",\"port\":33287}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"255.::-B\",\"port\":-1,\"token\":5}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"_ xn--p1ai\",\"port\":65535}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"example255\",\"port\":25565,\"token\":5}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"﻿[﻿com\",\"port\":25565}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\" -1example-\",\"port\":-1,\"token\":\"t\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"::101\",\"port\":-1,\"token\":\"t\"}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"_a1\",\"port\":65535,\"token\":5}",
+   "error": "TypeError: Connect token must be a string"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"][ xn--p1ai\",\"port\":65535,\"token\":\"t\"}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"]::com\",\"port\":25565}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"1010[comexample\",\"port\":16116,\"token\":5}",
+   "error": "TypeError: Connect token must be a string"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"_a ffff\",\"port\":0,\"token\":null}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"0\",\"port\":0}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"255_\",\"port\":25565}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"Bé.*example\",\"port\":65535}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\": example]ffff\",\"port\":52809}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"com\",\"port\":\"25565\",\"token\":\"t\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"a.xn--p1ai::.\",\"port\":0}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"﻿xn--p1ai*\",\"port\":25565}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"::\",\"port\":-1}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"B-é10\",\"port\":1}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"example\",\"port\":69148}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"example ]ffff\",\"port\":\"25565\",\"token\":\"t\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"a[*0a\",\"port\":\"25565\"}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"example﻿:\",\"port\":-1}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\":﻿]::\",\"port\":31594}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"écomexample\",\"port\":25565,\"token\":\"t\"}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"::﻿.*xn--p1ai\",\"port\":669}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"-\",\"port\":1}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"﻿:::\",\"port\":65535}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"xn--p1ai\",\"port\":42440}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"xn--p1ai\",\"port\":0,\"token\":\"t\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"com[\",\"port\":-1}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"10\",\"port\":63457}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"é\",\"port\":-1}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"Bexample \",\"port\":\"25565\"}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\":ffff::2550\",\"port\":0,\"token\":5}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"éexample:\",\"port\":\"25565\"}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"﻿*_[10\",\"port\":-1}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"xn--p1ai\",\"port\":\"25565\",\"token\":\"t\"}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\":\",\"port\":39958}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"0\",\"port\":36153,\"token\":\"t\"}",
+   "value": {
+    "type": "connect",
+    "host": "0",
+    "port": 36153,
+    "token": "t"
+   }
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"aé\",\"port\":65535}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"1\",\"port\":1.5,\"token\":\"t\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"xn--p1ai:\",\"port\":1.5}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"01\",\"port\":-1}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"1B:\",\"port\":25565}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"B1]example_\",\"port\":1,\"token\":\"t\"}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"--example\",\"port\":0,\"token\":\"t\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"10\",\"port\":-1}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"exampleexample1\",\"port\":1}",
+   "value": {
+    "type": "connect",
+    "host": "exampleexample1",
+    "port": 1
+   }
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"0]\",\"port\":55500}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\" \",\"port\":0}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"]-\",\"port\":\"25565\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"é\",\"port\":-1}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"0example11\",\"port\":0}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"affff\",\"port\":\"25565\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"*\",\"port\":1}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\" \",\"port\":1.5}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\" ﻿\",\"port\":65535,\"token\":5}",
+   "error": "TypeError: Connect token must be a string"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"::*255 \",\"port\":25565}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"1\",\"port\":-1}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"]﻿-::\",\"port\":25565}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"_\",\"port\":65535}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"2550 255\",\"port\":25565,\"token\":5}",
+   "error": "TypeError: Connect token must be a string"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"B-xn--p1ai1é\",\"port\":\"25565\",\"token\":null}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\".é*a\",\"port\":65535,\"token\":\"t\"}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"::0ffff\",\"port\":25565}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"example \",\"port\":\"25565\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"[acomffff::\",\"port\":65535}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\":ffff\",\"port\":\"25565\",\"token\":null}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\" ﻿10 \",\"port\":17347}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"10com::_example\",\"port\":\"25565\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\":a[255\",\"port\":-1}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"ffffffff \",\"port\":51408}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"255[ffffexample_\",\"port\":-1,\"token\":\"t\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"*ffff\",\"port\":11786}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\":  \",\"port\":1}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"B xn--p1ai\",\"port\":-1}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"aexample\",\"port\":1.5,\"token\":null}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"255ffff :\",\"port\":65535}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"::axn--p1ai1\",\"port\":0}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"[\",\"port\":0}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\" \",\"port\":0,\"token\":\"t\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"é\",\"port\":1.5}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"example*é]\",\"port\":65535,\"token\":5}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"0255é0\",\"port\":-1,\"token\":\"t\"}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"255_1com\",\"port\":25565}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"xn--p1ai[affff1\",\"port\":-1}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"é [_\",\"port\":25565}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"::\",\"port\":6264}",
+   "value": {
+    "type": "connect",
+    "host": "::",
+    "port": 6264
+   }
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"255\",\"port\":\"25565\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"﻿﻿1::\",\"port\":25565,\"token\":5}",
+   "error": "TypeError: Connect token must be a string"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"example\",\"port\":-1}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"﻿.\",\"port\":0}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"﻿_\",\"port\":25565}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"]\",\"port\":-1,\"token\":null}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"xn--p1ai1\",\"port\":1.5,\"token\":null}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"example1::]B\",\"port\":\"25565\"}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"0 \",\"port\":1,\"token\":null}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"-255*\",\"port\":1.5}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"*_﻿xn--p1ai \",\"port\":25565}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"é1_1\",\"port\":\"25565\"}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"é*com*\",\"port\":-1}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"10-\",\"port\":0,\"token\":null}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"é﻿. .\",\"port\":65535,\"token\":\"t\"}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"0﻿B\",\"port\":25565,\"token\":null}",
+   "error": "TypeError: Connect token must be a string"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"éa_1-\",\"port\":\"25565\"}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"0﻿ffff1\",\"port\":-1}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"B*\",\"port\":\"25565\"}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"a-*\",\"port\":\"25565\",\"token\":null}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"1examplea \",\"port\":65535,\"token\":5}",
+   "error": "TypeError: Connect token must be a string"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"10[\",\"port\":65535,\"token\":null}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"::\",\"port\":0}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"com-ffff\",\"port\":\"25565\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"-\",\"port\":25184,\"token\":null}",
+   "error": "TypeError: Connect token must be a string"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"xn--p1aixn--p1ai_\",\"port\":21468}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"﻿\",\"port\":25565}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\" \",\"port\":0}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"B\",\"port\":65535}",
+   "value": {
+    "type": "connect",
+    "host": "b",
+    "port": 65535
+   }
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"example\",\"port\":65535}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"10:écom\",\"port\":25565}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"*\",\"port\":65535}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"xn--p1aia10_example\",\"port\":25565,\"token\":null}",
+   "error": "TypeError: Connect token must be a string"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"example1255xn--p1ai\",\"port\":0}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"]:ffff*\",\"port\":-1}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"com10.examplexn--p1ai\",\"port\":1}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"example\",\"port\":25565}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"::::example\",\"port\":1.5}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\". ffff\",\"port\":\"25565\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"*xn--p1ai255255[\",\"port\":25565}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\" \",\"port\":1,\"token\":null}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"]\",\"port\":25565}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"]::\",\"port\":12616}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"example255[\",\"port\":65535}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"1_\",\"port\":28324}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"-\",\"port\":1.5,\"token\":null}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"xn--p1ai\",\"port\":\"25565\"}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"0xn--p1aiexample\",\"port\":65535,\"token\":\"t\"}",
+   "value": {
+    "type": "connect",
+    "host": "0xn--p1aiexample",
+    "port": 65535,
+    "token": "t"
+   }
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"B\",\"port\":-1}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"10\",\"port\":0}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\".com*_a\",\"port\":0,\"token\":null}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"com\",\"port\":-1,\"token\":null}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"[-coma\",\"port\":60186,\"token\":5}",
+   "error": "TypeError: Connect token must be a string"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"25510\",\"port\":1.5}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"﻿\",\"port\":-1}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\" -\",\"port\":\"25565\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"﻿0 \",\"port\":62434}",
+   "value": {
+    "type": "connect",
+    "host": "0",
+    "port": 62434
+   }
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\" *ffff\",\"port\":2597}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"[::\",\"port\":25565}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"_xn--p1ai\",\"port\":25565}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"* ﻿\",\"port\":0}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"[ \",\"port\":\"25565\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"é::\",\"port\":65535,\"token\":\"t\"}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\":]:: \",\"port\":-1}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"xn--p1ai\",\"port\":0,\"token\":null}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"0 []xn--p1ai\",\"port\":25565}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"é\",\"port\":-1}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"﻿\",\"port\":1.5}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"xn--p1ai\",\"port\":1.5}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"[10xn--p1aiexampleexample\",\"port\":65535,\"token\":5}",
+   "error": "TypeError: Connect token must be a string"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"* éB\",\"port\":0}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"255[::example\",\"port\":-1,\"token\":5}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"0::0example255\",\"port\":6736,\"token\":\"t\"}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"_[0::\",\"port\":65535,\"token\":null}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"xn--p1ai*_.*\",\"port\":25565}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"0-.\",\"port\":65929,\"token\":\"t\"}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"[example]_\",\"port\":1.5}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"_﻿\",\"port\":1,\"token\":null}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"255*\",\"port\":65535}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"a[\",\"port\":65535}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"]0[\",\"port\":65535}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"_[\",\"port\":-1,\"token\":\"t\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"]1﻿\",\"port\":1.5}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\" a255com\",\"port\":1}",
+   "value": {
+    "type": "connect",
+    "host": "a255com",
+    "port": 1
+   }
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"1::]\",\"port\":670}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"xn--p1aia*a_\",\"port\":1.5}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"]ffffffffB﻿\",\"port\":0}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"-_com\",\"port\":0}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"[﻿\",\"port\":-1}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"xn--p1aiBa0\",\"port\":61974,\"token\":null}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"_ .\",\"port\":47145}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"]\",\"port\":6209}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"]﻿.\",\"port\":1.5}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"example:[\",\"port\":1}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"example::::\",\"port\":1,\"token\":5}",
+   "error": "TypeError: Connect token must be a string"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"]\",\"port\":7827}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"] 10 ffff\",\"port\":65535}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"  xn--p1ai]\",\"port\":25565}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"xn--p1ai examplea\",\"port\":1}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"_::-\",\"port\":65535,\"token\":\"t\"}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"*\",\"port\":-1}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\" ]*\",\"port\":0,\"token\":5}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"xn--p1aicom-xn--p1ai_\",\"port\":0}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"﻿\",\"port\":1.5}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"**ffff\",\"port\":\"25565\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"]*--\",\"port\":1}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"1\",\"port\":-1,\"token\":null}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"_::\",\"port\":24367}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"255﻿a10\",\"port\":-1}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\".\",\"port\":65535,\"token\":5}",
+   "error": "TypeError: Connect token must be a string"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"[*\",\"port\":48249,\"token\":\"t\"}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"255[a.\",\"port\":65535}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"-*com1example\",\"port\":1,\"token\":\"t\"}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"1é _*\",\"port\":-1}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"com\",\"port\":0,\"token\":\"t\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"1\",\"port\":1.5,\"token\":null}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"﻿a[*\",\"port\":-1,\"token\":null}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"éa\",\"port\":0,\"token\":5}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"a﻿﻿\",\"port\":65535,\"token\":\"t\"}",
+   "value": {
+    "type": "connect",
+    "host": "a",
+    "port": 65535,
+    "token": "t"
+   }
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"_exampleffff-\",\"port\":0}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"1﻿:\",\"port\":1}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"a0::10::\",\"port\":25565,\"token\":5}",
+   "error": "TypeError: Connect token must be a string"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"::xn--p1ai]*\",\"port\":1}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"B-:*::\",\"port\":1,\"token\":\"t\"}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"B0.*::\",\"port\":1.5,\"token\":5}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"*_\",\"port\":68707,\"token\":\"t\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"255\",\"port\":\"25565\"}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\" 255]0B\",\"port\":-1}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"*\",\"port\":65535}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"0[\",\"port\":\"25565\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"::]-[\",\"port\":\"25565\"}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"B\",\"port\":65535}",
+   "value": {
+    "type": "connect",
+    "host": "b",
+    "port": 65535
+   }
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"﻿\",\"port\":65535,\"token\":\"t\"}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"a]éB \",\"port\":65535,\"token\":5}",
+   "error": "TypeError: Connect token must be a string"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"0 :xn--p1ai\",\"port\":25565}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"]*\",\"port\":65535,\"token\":\"t\"}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"example\",\"port\":25565}",
+   "value": {
+    "type": "connect",
+    "host": "example",
+    "port": 25565
+   }
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"com-aé\",\"port\":39118,\"token\":\"t\"}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"﻿::ffff 10\",\"port\":\"25565\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"﻿éé\",\"port\":22590,\"token\":\"t\"}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"-_\",\"port\":65535}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"B \",\"port\":\"25565\"}",
+   "error": "TypeError: Connect port must be an integer from 1 to 65535"
+  },
+  {
+   "text": "{\"type\":\"flow\",\"host\":\"Bxn--p1ai\",\"port\":0}",
+   "error": "TypeError: First control message must have type 'connect'"
+  },
+  {
+   "text": "{\"type\":\"connect\",\"host\":\"com_com::\",\"port\":51965}",
+   "error": "TypeError: Connect host is not a valid IP address or DNS name"
+  }
+ ]
+}
