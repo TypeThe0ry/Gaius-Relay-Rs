@@ -130,11 +130,11 @@ async fn slow_browser_pauses_tcp_reads() {
     };
     // Not reading the WebSocket: the relay must stop reading TCP.
     wait_for("relay pause", || STATS.server_pauses.get() > pauses).await;
-    // One TCP read (64 KiB) is the most the browser queue may hold.
+    // The backlog (256 KiB) plus one TCP read (64 KiB) is the most the browser queue may hold.
     for _ in 0..20 {
         let buffered = STATS.server_buffered_bytes.get();
         assert!(
-            buffered <= 64 * 1024,
+            buffered <= 256 * 1024 + 64 * 1024,
             "the down queue stays bounded: {buffered}"
         );
         tokio::time::sleep(Duration::from_millis(10)).await;
@@ -385,6 +385,179 @@ async fn keepalives_are_answered_and_excised() {
         wanted.extend(&other);
         assert_eq!(received, wanted, "{}", profile.name);
     }
+}
+
+/// While the browser has paused the flow, the relay keeps reading the server: keepalives are answered at once, and
+/// the other bytes are held back from the browser and released, in order, on resume (Create_26.x RJ23).
+#[tokio::test]
+async fn paused_browser_keepalives_are_answered() {
+    let _serial = SERIAL.lock().await;
+    let relay = relay(&[]).await;
+    let (listener, port) = tcp_fixture().await;
+    let profile = versions::ALL[0];
+    let mut ws = tunnel(&relay, port).await;
+    let (mut server, _) = listener.accept().await.unwrap();
+    let prefix = configuration_prefix(profile, port);
+    ws.send(Message::Binary(prefix.clone().into()))
+        .await
+        .unwrap();
+    let mut buffer = vec![0u8; prefix.len()];
+    server.read_exact(&mut buffer).await.unwrap();
+    ws.send(Message::text(r#"{"type":"flow","paused":true}"#))
+        .await
+        .unwrap();
+    assert_eq!(
+        next(&mut ws).await,
+        Message::text(r#"{"type":"flow","paused":true}"#)
+    );
+    let first = compressed(0x7e, b"first");
+    let second = compressed(0x7e, b"second");
+    let keepalive = compressed(
+        profile.configuration.clientbound_keep_alive,
+        &[8, 7, 6, 5, 4, 3, 2, 1],
+    );
+    let mut stream = first.clone();
+    stream.extend(&keepalive);
+    stream.extend(&second);
+    server.write_all(&stream).await.unwrap();
+    let mut reply = vec![0u8; 11];
+    tokio::time::timeout(Duration::from_secs(5), server.read_exact(&mut reply))
+        .await
+        .expect("keepalive answered while the browser is paused")
+        .unwrap();
+    assert_eq!(
+        reply,
+        compressed(
+            profile.configuration.serverbound_keep_alive,
+            &[8, 7, 6, 5, 4, 3, 2, 1]
+        )
+    );
+    assert!(
+        tokio::time::timeout(
+            Duration::from_millis(200),
+            futures_util::StreamExt::next(&mut ws)
+        )
+        .await
+        .is_err(),
+        "nothing reaches a paused browser"
+    );
+    ws.send(Message::text(r#"{"type":"flow","paused":false}"#))
+        .await
+        .unwrap();
+    assert_eq!(
+        next(&mut ws).await,
+        Message::text(r#"{"type":"flow","paused":false}"#)
+    );
+    let mut received = Vec::new();
+    while received.len() < first.len() + second.len() {
+        if let Message::Binary(bytes) = next(&mut ws).await {
+            received.extend_from_slice(&bytes);
+        }
+    }
+    let mut wanted = first.clone();
+    wanted.extend(&second);
+    assert_eq!(received, wanted, "held bytes arrive once and in order");
+}
+
+/// During the join (here: configuration) a paused browser gets the join bound: a keepalive behind 1 MiB of
+/// registry-sized traffic, four times the in-game bound, is still read and answered.
+#[tokio::test]
+async fn paused_browser_join_holds_more_than_the_game_bound() {
+    let _serial = SERIAL.lock().await;
+    let relay = relay(&[]).await;
+    let (listener, port) = tcp_fixture().await;
+    let profile = versions::ALL[0];
+    let mut ws = tunnel(&relay, port).await;
+    let (mut server, _) = listener.accept().await.unwrap();
+    let prefix = configuration_prefix(profile, port);
+    ws.send(Message::Binary(prefix.clone().into()))
+        .await
+        .unwrap();
+    let mut buffer = vec![0u8; prefix.len()];
+    server.read_exact(&mut buffer).await.unwrap();
+    ws.send(Message::text(r#"{"type":"flow","paused":true}"#))
+        .await
+        .unwrap();
+    assert_eq!(
+        next(&mut ws).await,
+        Message::text(r#"{"type":"flow","paused":true}"#)
+    );
+    let body: Vec<u8> = (0..8 * 1024u32).map(|i| (i % 251) as u8).collect();
+    let mut stream = Vec::new();
+    for _ in 0..128 {
+        stream.extend(compressed(0x7e, &body));
+    }
+    let payload = stream.clone();
+    stream.extend(compressed(
+        profile.configuration.clientbound_keep_alive,
+        &[1, 3, 5, 7, 9, 11, 13, 15],
+    ));
+    let writer = tokio::spawn(async move {
+        server.write_all(&stream).await.unwrap();
+        let mut reply = vec![0u8; 11];
+        tokio::time::timeout(Duration::from_secs(5), server.read_exact(&mut reply))
+            .await
+            .expect("keepalive behind 1 MiB answered while the browser is paused")
+            .unwrap();
+        reply
+    });
+    let reply = writer.await.unwrap();
+    assert_eq!(
+        reply,
+        compressed(
+            profile.configuration.serverbound_keep_alive,
+            &[1, 3, 5, 7, 9, 11, 13, 15]
+        )
+    );
+    ws.send(Message::text(r#"{"type":"flow","paused":false}"#))
+        .await
+        .unwrap();
+    let mut received = Vec::new();
+    while received.len() < payload.len() {
+        if let Message::Binary(bytes) = next(&mut ws).await {
+            received.extend_from_slice(&bytes);
+        }
+    }
+    assert!(received == payload, "held bytes arrive once and in order");
+}
+
+/// A server close while the browser is paused still delivers the held bytes (a disconnect reason) before the
+/// Close frame.
+#[tokio::test]
+async fn paused_browser_gets_held_bytes_before_close() {
+    let _serial = SERIAL.lock().await;
+    let relay = relay(&[]).await;
+    let (listener, port) = tcp_fixture().await;
+    let profile = versions::ALL[0];
+    let mut ws = tunnel(&relay, port).await;
+    let (mut server, _) = listener.accept().await.unwrap();
+    let prefix = configuration_prefix(profile, port);
+    ws.send(Message::Binary(prefix.clone().into()))
+        .await
+        .unwrap();
+    let mut buffer = vec![0u8; prefix.len()];
+    server.read_exact(&mut buffer).await.unwrap();
+    ws.send(Message::text(r#"{"type":"flow","paused":true}"#))
+        .await
+        .unwrap();
+    assert_eq!(
+        next(&mut ws).await,
+        Message::text(r#"{"type":"flow","paused":true}"#)
+    );
+    let last = compressed(0x02, b"kicked: reason");
+    server.write_all(&last).await.unwrap();
+    drop(server);
+    let mut received = Vec::new();
+    while received.len() < last.len() {
+        if let Message::Binary(bytes) = next(&mut ws).await {
+            received.extend_from_slice(&bytes);
+        }
+    }
+    assert_eq!(received, last);
+    assert_eq!(
+        close_of(&mut ws).await,
+        (1000, "TCP connection closed".to_string())
+    );
 }
 
 async fn lan(relay: &Relay, role: &str, session: &str) -> Client {
