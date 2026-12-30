@@ -19,6 +19,8 @@ use super::{CloseCause, STATS};
 
 /// How long teardown waits for the browser's Close.
 pub const CLOSE_WAIT: Duration = Duration::from_secs(30);
+/// Queue slots kept after a flush empties the queue.
+const QUEUE_KEEP: usize = 64;
 
 pub type Stream<S> = SplitStream<WebSocketStream<S>>;
 
@@ -113,6 +115,11 @@ where
                     Poll::Ready(Ok(())) => {}
                 }
                 self.in_sink = false;
+            }
+            // A burst (a paused join releases thousands of slices) grows the queue's slot array; give it back once
+            // drained so a tunnel in game keeps only a small queue.
+            if self.queue.capacity() > QUEUE_KEEP {
+                self.queue.shrink_to(QUEUE_KEEP);
             }
             let flushed = std::mem::take(&mut self.bytes);
             STATS.server_buffered_bytes.sub(flushed as u64);

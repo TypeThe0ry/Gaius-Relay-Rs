@@ -27,6 +27,33 @@ use crate::trace_event;
 
 /// The largest TCP read.
 pub const READ_SIZE: usize = 64 * 1024;
+/// Server bytes the relay may hold for a slow browser in game before TCP reads stop: bytes in the browser queue, or,
+/// while the browser has paused the flow, bytes held back from it. Reading on lets the relay see and answer keepalives
+/// behind traffic the browser cannot take yet; the bound is this plus one read. 256 KiB is about 27 s of a halted
+/// client in an idle world and 13-27 s in active play (Create_26.x RJ23: a page 50x slower paused the flow, the relay
+/// stopped reading, its keepalive answers stopped and the server timed the player out).
+pub const GAME_BACKLOG_BYTES: usize = 256 * 1024;
+/// The bound during the join: login, configuration (registry sync) and the first [`JOIN_PLAY_WINDOW`] of PLAY
+/// (initial chunks). A measured modded join sends 834 KB in 5 s and 1.05 MB in 20 s.
+pub const JOIN_BACKLOG_BYTES: usize = 4 * 1024 * 1024;
+/// How long after PLAY starts the join bound still applies (server time).
+pub const JOIN_PLAY_WINDOW: Duration = Duration::from_secs(30);
+
+/// The hold bound for the current phase. A tunnel that is not framed Minecraft has no keepalives to answer and
+/// gets the game bound.
+fn backlog_bound(connection: &Connection, play_started: Option<Instant>) -> usize {
+    let joining = match connection.phase() {
+        crate::minecraft::Phase::Play => {
+            play_started.is_none_or(|at| at.elapsed() < JOIN_PLAY_WINDOW)
+        }
+        _ => true,
+    };
+    if joining && connection.is_framed() {
+        JOIN_BACKLOG_BYTES
+    } else {
+        GAME_BACKLOG_BYTES
+    }
+}
 /// How long the browser must be silent in Play before a synthetic tick.
 pub const STALL_GRACE: Duration = Duration::from_millis(100);
 /// Capacity of the control inbox fed by other tunnels (skin announcements).
@@ -332,6 +359,9 @@ where
     let mut plan: Vec<Segment> = Vec::new();
     let mut up = Up::default();
     let mut browser_paused = false;
+    // Server bytes read while the browser has paused the flow, released in order on resume.
+    let mut held: VecDeque<Bytes> = VecDeque::new();
+    let mut held_bytes = 0usize;
     let mut last_client_traffic = Instant::now();
     let mut tick_pending = false;
     let mut stall_counted = false;
@@ -346,6 +376,11 @@ where
     // Teardown steps 1–6; the caller sends Close and frees the slot.
     macro_rules! finish {
         ($ending:expr) => {{
+            // Held server bytes go to the browser queue, which the close flushes before its Close frame: the
+            // server's last packets (a disconnect reason) still reach a paused browser.
+            for bytes in std::mem::take(&mut held) {
+                down.push_binary(bytes);
+            }
             lease.release();
             if stall_counted {
                 STATS.stall_timers.dec();
@@ -386,7 +421,13 @@ where
         }
         let tick_due = (!tick_pending && connection.tick_frame().is_some())
             .then(|| tokio::time::Instant::from_std(last_client_traffic + STALL_GRACE));
-        let reading_tcp = down.is_empty() && !browser_paused;
+        let backlog = if browser_paused {
+            held_bytes
+        } else {
+            down.bytes()
+        };
+        let bound = backlog_bound(&connection, play_started);
+        let reading_tcp = backlog < bound;
         tokio::select! {
             biased;
             _ = shutdown.changed() => finish!(Ending::Terminated),
@@ -453,8 +494,15 @@ where
                     last_activity = Instant::now();
                     match parse_flow(text.as_str()) {
                         Some(paused) => {
+                            trace_event!("browser flow paused={paused} queued={} phase={}", down.bytes(), connection.phase().as_str());
                             browser_paused = paused;
                             down.push_text(ControlMessage::Flow { paused }.to_json());
+                            if !paused {
+                                for bytes in std::mem::take(&mut held) {
+                                    down.push_binary(bytes);
+                                }
+                                held_bytes = 0;
+                            }
                         }
                         None => finish!(Ending::Close(control::INVALID_CONTROL)),
                     }
@@ -508,11 +556,16 @@ where
                     STATS.client_max_drain_micros.observe(inspect_started.elapsed().as_micros() as u64);
                     if was_framed && !connection.is_framed() && !rx.is_empty() {
                         // Held keepalive-candidate bytes are now opaque: send them on.
-                        let held = rx.split().freeze();
+                        let candidate = rx.split().freeze();
                         STATS.server_enqueued_frames.inc();
-                        STATS.server_enqueued_bytes.add(held.len() as u64);
+                        STATS.server_enqueued_bytes.add(candidate.len() as u64);
                         STATS.server_websocket_messages.inc();
-                        down.push_binary(held);
+                        if browser_paused {
+                            held_bytes += candidate.len();
+                            held.push_back(candidate);
+                        } else {
+                            down.push_binary(candidate);
+                        }
                     }
                     up.push(UpItem::Data(data));
                 }
@@ -552,8 +605,8 @@ where
                     let drain_started = Instant::now();
                     let framed = connection.is_framed();
                     telemetry.server_frame_starts.clear();
-                    let held = connection.on_server(&rx, &mut plan, &mut telemetry);
-                    let data = rx.split_to(rx.len() - held).freeze();
+                    let partial = connection.on_server(&rx, &mut plan, &mut telemetry);
+                    let data = rx.split_to(rx.len() - partial).freeze();
                     let source_kind = if framed { "parsed-frame" } else { "opaque-direct" };
                     let mut drained_frames = 0usize;
                     for segment in &plan {
@@ -580,7 +633,12 @@ where
                                     let kind = if frames > 1 { "parsed-batch" } else { source_kind };
                                     timeline.record(kind, bytes.len(), connection.phase().as_str(), before, before + bytes.len(), browser_paused);
                                 }
-                                down.push_binary(bytes);
+                                if browser_paused {
+                                    held_bytes += bytes.len();
+                                    held.push_back(bytes);
+                                } else {
+                                    down.push_binary(bytes);
+                                }
                             }
                             Segment::Excise { reply, .. } => {
                                 if !up.is_empty() {
@@ -616,7 +674,10 @@ where
                 }
             }
         }
-        if down.stalled && down.bytes() > 0 && !read_deferred {
+        if down.stalled
+            && down.bytes() >= backlog_bound(&connection, play_started)
+            && !read_deferred
+        {
             read_deferred = true;
             STATS.server_pauses.inc();
         }
@@ -638,5 +699,52 @@ async fn sleep_until(deadline: Option<tokio::time::Instant>) {
     match deadline {
         Some(deadline) => tokio::time::sleep_until(deadline).await,
         None => std::future::pending().await,
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::minecraft::{Phase, test_handshake, versions};
+
+    struct Silent;
+    impl Events for Silent {}
+
+    /// Login and configuration, and PLAY's first [`JOIN_PLAY_WINDOW`], get the join bound; later PLAY gets the game
+    /// bound; a tunnel that is not framed Minecraft gets the game bound.
+    #[test]
+    fn backlog_bound_follows_the_join() {
+        let profile = versions::ALL[0];
+        let mut connection = Connection::new(true, 16 << 20);
+        assert_eq!(
+            backlog_bound(&connection, None),
+            GAME_BACKLOG_BYTES,
+            "not framed yet"
+        );
+        connection.on_browser(
+            &test_handshake(profile.protocol_version, "localhost", 2),
+            &mut Silent,
+        );
+        assert_eq!(connection.phase(), Phase::Login);
+        assert_eq!(backlog_bound(&connection, None), JOIN_BACKLOG_BYTES);
+        connection.on_browser(
+            &[1, profile.login.serverbound_login_acknowledged],
+            &mut Silent,
+        );
+        assert_eq!(connection.phase(), Phase::Configuration);
+        assert_eq!(backlog_bound(&connection, None), JOIN_BACKLOG_BYTES);
+        connection.on_browser(&[1, profile.configuration.serverbound_finish], &mut Silent);
+        assert_eq!(connection.phase(), Phase::Play);
+        assert_eq!(
+            backlog_bound(&connection, None),
+            JOIN_BACKLOG_BYTES,
+            "PLAY just started"
+        );
+        assert_eq!(
+            backlog_bound(&connection, Some(Instant::now())),
+            JOIN_BACKLOG_BYTES
+        );
+        let joined = Instant::now() - JOIN_PLAY_WINDOW - Duration::from_secs(1);
+        assert_eq!(backlog_bound(&connection, Some(joined)), GAME_BACKLOG_BYTES);
     }
 }
